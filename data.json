@@ -1,1 +1,20 @@
-PLACEHOLDER_AGAIN
+[
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "SpaceX Starmind：FCC批准最多100万颗轨道AI数据中心卫星",
+    "date": "2026-11-26",
+    "summary": "太阳能供电在太空处理AI算力，开启轨道数据中心时代。",
+    "point": "算力从地面走向太空",
+    "link": "#"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "从22到267：法国联盟站点靠Bing+超长尾拿下ChatGPT流量",
+    "date": "2026-11-18",
+    "summary": "法国沙发床垫比价站无广告无外链，从每天22次AI访问涨到267次。ChatGPT占97%。",
+    "point": "Bing Webmaster + IndexNow + 超长尾页",
+    "link": "https://x.com/Affiseo_/status/2121184761490116745"
+  }
+]
