@@ -1,1 +1,236 @@
-PLACEHOLDER_CONTENT
+[
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "GEO Playbook 2026：如何让品牌被AI搜索引用",
+    "date": "2026-12-01",
+    "summary": "58%搜索无点击，强调实体建设、答案优先结构与30天计划。",
+    "point": "实体信号 + 20个买家问题 + 40-60字答案块 + 引用追踪",
+    "link": "https://heyemmett.com/blogs/geo-playbook-ai-search-visibility"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "Generative Engine Optimization 2026实战手册",
+    "date": "2026-12-01",
+    "summary": "GEO vs SEO vs AEO对比、12策略、robots.txt与30天计划。",
+    "point": "可索引 + 答案优先 + 事实溯源 + 实体一致性",
+    "link": "https://saizul.com/generative-engine-optimization-geo/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "Helium SEO GEO & AIO Tactics 2026",
+    "date": "2026-11-29",
+    "summary": "AI更依赖已有排名与纯文本事实，本地引用数据。",
+    "point": "plain sentences关键事实 + 目录奖项信号",
+    "link": "https://helium-seo.com/blog/geo-aio-tactics/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "如何在Google AI Overviews中排名（2026）",
+    "date": "2026-12-01",
+    "summary": "50-70字定义块、FAQPage schema与六步清单。",
+    "point": "开篇quote-ready答案 + 验证专家 + 特定schema",
+    "link": "https://www.pepper.inc/blog/how-to-rank-in-google-ai-overviews-the-2026-playbook"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "GEO统计2026：引用增加策略数据",
+    "date": "2026-11-29",
+    "summary": "添加引用+40.9%，统计+30.6%，关键词堆砌下降。",
+    "point": "证据与引用优先于关键词",
+    "link": "https://axis-intelligence.com/geo-statistics/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "Google Search Console现可查看AI Overviews点击",
+    "date": "2026-12-01",
+    "summary": "今日上线AI点击数据，部分站点AI点击率更高。",
+    "point": "立即导出页面建基线，关注转化页",
+    "link": "https://x.com/louiejancevski/status/2127817805420507375"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "AI杀入小红书：9.6元生成数字人吃播，批量月流水800万",
+    "date": "2026-12-01",
+    "summary": "4张图+AI几分钟出片，同城代做等5类路径已跑通。",
+    "point": "立人设 → 4张图工作流 → 同城代做差价 → 矩阵",
+    "link": "https://www.thepaper.cn/newsDetail_forward_34593877"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "小红书0-1完整实战SOP：21天起号到变现",
+    "date": "2026-11-24",
+    "summary": "三圈定位、对标拆解、爆款四层结构全流程。",
+    "point": "先发十条验证 → 边发边复盘 → 双路径变现",
+    "link": "https://www.a5.org.cn/jsjc/xmtyy/801993.html"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "AI写作接单SOP：公众号/小红书/电商文案",
+    "date": "2026-12-01",
+    "summary": "Prompt+人工润色30%+多平台接单，新手月入1500+。",
+    "point": "低价换好评 → 标准化交付 → 复购涨价",
+    "link": "http://ai8899.cn/tutorials/10951"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "10位小红书实战者推荐：快速起号变现",
+    "date": "2026-12-01",
+    "summary": "包括小晚不在保姆级教程等可直接对标。",
+    "point": "像素级拆中小博主 → 先发十条",
+    "link": "https://x.com/Asielokkk/status/2127772905572536503"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "小红书创作者稳定赚钱路径：商单到买手共创",
+    "date": "2026-09-18",
+    "summary": "多元经营三年后收入显著更高，种收联动转化提升。",
+    "point": "蒲公英起步 → 种收一体 → 买手 → 共创",
+    "link": "https://cj.sina.com.cn/articles/view/5240327938/138590f0200102ui1i"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "心理学家：1个技巧快速停止反刍",
+    "date": "2026-11-25",
+    "summary": "正念叙述、控制清单、定时担忧窗口与去融合。",
+    "point": "15-20分钟担忧时间 + 想法标签 + 身体行动",
+    "link": "https://www.prevention.com/health/mental-health/a74518875/how-to-stop-ruminating/"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "停止过度思考的9个有效技巧",
+    "date": "2026-11-30",
+    "summary": "命名循环、担忧窗口、区分可解决、身体移动。",
+    "point": "每天15分钟担忧窗口 + 10分钟身体活动",
+    "link": "https://counselclinic.com/blog/how-to-stop-overthinking/"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "重定向过度思考而非强行停止",
+    "date": "2026-11-29",
+    "summary": "把为什么/如果改成什么/如何，第三人称对话。",
+    "point": "写下来换问题 + 15分钟窗口后写下一步",
+    "link": "https://www.psychreg.org/how-redirect-overthinking-instead-trying-stop-it/"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "停止过度思考：证据支持的工具",
+    "date": "2026-11-01",
+    "summary": "预定担忧时间、认知去融合、行为激活。",
+    "point": "固定时间担忧 + 先行动再等动机",
+    "link": "https://goodlives.in/overthinking/"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "8种打断过度思考循环的技术",
+    "date": "2026-11-27",
+    "summary": "命名、计划担忧、写下来、控制圈等。",
+    "point": "每日担忧槽 + 第三人称自我对话",
+    "link": "https://ultiself.com/blog/how-to-stop-overthinking"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "Becky DeGrossa：IBM 20年后副业做到$2M",
+    "date": "2026-12-01",
+    "summary": "从治疗师办公室起步帮同行做资料，现年利润约$30万。",
+    "point": "从日常被问技能切入 → 小群验证 → 系统化",
+    "link": "https://hotpaths.com/i-grew-my-side-gig-into-a-2m-business-after-20-years-at-ibm/"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "Harlan Rappaport：Fiverr邮件营销5年利润$833k",
+    "date": "2026-12-01",
+    "summary": "从$5起步涨到月套餐$3k+后全职。",
+    "point": "低价换评价 → 逐步涨价 → 月度套餐",
+    "link": "https://hotpaths.com/i-quit-my-job-to-scale-my-profitable-side-hustle-as-a-freelancer/"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "Aliena Cai：eBay设计师辞职做UX课程",
+    "date": "2026-12-01",
+    "summary": "YouTube验证后辞职，学员超1000人回到六位数。",
+    "point": "内容先验证收入 → 再辞职 → 有机流量",
+    "link": "https://hotpaths.com/i-quit-my-big-tech-job-to-go-full-time-on-my-side-hustle-mistakes-i-made/"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "Carter Osborne：文书咨询全职后年入$222k",
+    "date": "2025-07-18",
+    "summary": "在职从$58k做到$114k后全职近乎翻倍。",
+    "point": "先兼职验证 → 全职后客户增长",
+    "link": "https://www.entrepreneur.com/starting-a-business/i-took-my-side-hustle-full-time-and-earned-222000-last/494769"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "中年总监18个月转型咨询收入+85%",
+    "date": "2026-04-01",
+    "summary": "每周10小时学习+内容，18个月到预计$222k。",
+    "point": "利基博客吸引首批 → 转介绍 → 固定客户",
+    "link": "https://workings.me/pulse/mid-career-navigation-success-story"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Anthropic推迟下一前沿模型至2027年1月",
+    "date": "2026-11-30",
+    "summary": "为提升安全与对齐推迟预训练，实验14天RSI等待期。",
+    "point": "100+工程师转向安全 → 14天等待期",
+    "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "OpenAI合并Chat与Work，12月起共享用量",
+    "date": "2026-11-25",
+    "summary": "Plus/Pro/Business共享额度，重度用户可能更快触限，Instant无限。",
+    "point": "关注用量仪表盘 → Instant不受限",
+    "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "今日AI简报：Anthropic延迟与OpenAI额度",
+    "date": "2026-12-01",
+    "summary": "涵盖安全延迟、额度合并等前沿动态。",
+    "point": "跟踪可立即影响使用的产品与安全变化",
+    "link": "https://aibriefing.dev/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "SpaceX Starmind：FCC批准最多100万颗轨道AI卫星",
+    "date": "2026-11-26",
+    "summary": "太阳能供电在太空处理AI算力。",
+    "point": "轨道计算可能改变算力成本格局",
+    "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-26-2026/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Anthropic创纪录IPO，双方推安全护栏",
+    "date": "2026-11-20",
+    "summary": "市值约1.8万亿美元，呼吁对超智能设共同标准。",
+    "point": "监管与自我约束并行影响发布节奏",
+    "link": "https://www.distillintelligence.com/briefings/ai-leaders-2026-11-20"
+  }
+]
