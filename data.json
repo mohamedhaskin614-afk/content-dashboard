@@ -2,6 +2,276 @@
   {
     "cat": "geo",
     "tag": "出海营销 / GEO",
+    "title": "Google Search Console正式显示AI点击与CTR",
+    "date": "2026-12-04",
+    "summary": "12月1日起生成式AI表现报告可查看AI Overviews和AI Mode带来的点击与点击率，不再只看展示。",
+    "point": "GEO仍是SEO，先用新报告监控真实点击，再优化独特经验内容。",
+    "link": "https://freelance-marketing-digital-theo.com/blog/seo-geo-updates-late-2026/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "67条2026 AI搜索与GEO统计数据",
+    "date": "2026-12-02",
+    "summary": "ChatGPT周活12亿，AI助手仅贡献0.6%网站流量，AI Overviews出现在60%信息类搜索，有机CTR受影响显著。",
+    "point": "引用率与点击分离，需同时优化被引用概率和后续转化路径。",
+    "link": "https://machined.ai/blog/ai-search-geo-statistics"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "Google官方AEO/GEO指南：仍是SEO无需特殊文件",
+    "date": "2026-12-01",
+    "summary": "Danny Sullivan明确AI Overviews和AI Mode使用核心排名系统，不需要llms.txt或特殊标记，建议AI SEO术语。",
+    "point": "发布独特经验、参与真实讨论、提供关注方式，用Search Console新报告追踪。",
+    "link": "https://www.qwestyon.com/blog/google-aeo-geo-guidance-ai-search-conversation"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "GEO Playbook 2026：如何被AI搜索引用",
+    "date": "2026-07-26",
+    "summary": "58%搜索无点击结束，不同引擎策略不同：Google AI Overviews看top10，ChatGPT看Bing索引，Perplexity偏实时。",
+    "point": "先做传统SEO打基础，再针对目标引擎做结构化与可提取段落优化。",
+    "link": "https://heyemmett.com/blogs/geo-playbook-ai-search-visibility"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "Nightwatch研究：2885条AI答案揭示SEO与GEO差异",
+    "date": "2026-11-17",
+    "summary": "ChatGPT与Google AI Overviews仅8%引用站点重叠；Google AI Mode 87%答案引用YouTube，AI Overviews降低点击约40%。",
+    "point": "没有单一AI搜索可优化，Google侧要重视视频，其他引擎侧重文本与引用。",
+    "link": "https://nightwatch.io/blog/seo-and-geo/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "GeoGen完整GEO指南：400个AI Overviews研究",
+    "date": "2026-12-07",
+    "summary": "74.9%被AI Overviews引用的URL不在Google前10，强排名不等于被引用，Google重申无需特殊文件。",
+    "point": "优化可提取的自包含答案、第一方数据与专家引用，定期刷新。",
+    "link": "https://geogen.io/articles/generative-engine-optimization-the-ultimate-guide-to-geo"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "深度拆解X快速涨粉的8种打法",
+    "date": "2026-12-06",
+    "summary": "调研27位博主，有人3天净增2.3万粉；先选实操教程/经验/作品等可帮助内容，再靠评论引用连载让人看见。",
+    "point": "别抄大号工作量，先用自己能持续解决的具体问题起号。",
+    "link": "https://x.com/situking/status/2129767616332112366"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "十个月300期内容全网十万粉实战复盘",
+    "date": "2026-12-06",
+    "summary": "oil-oil五平台做到10万粉，拆解三类选题、Yak Shaving持续找题、四步数据复盘与AI自动化一鱼多吃。",
+    "point": "人工只抓选题与录制，跨平台错位可让单条内容总曝光放大5-10倍。",
+    "link": "https://web3.coffee/vault/30"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "749条回复只换19关注：长文才是涨粉转折点",
+    "date": "2026-12-09",
+    "summary": "从0到1万粉平均54天，几乎都靠一篇能照着做的实操长文；回复露脸，长文负责转化。",
+    "point": "定位窄而具体，短帖测选题，长文负责涨粉。",
+    "link": "https://x.com/davesthepatyguy/status/2130573753474277654"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "用Claude写代码做动画起号的10位案例",
+    "date": "2026-11-28",
+    "summary": "有人一个月0到10万粉、单条342万播放；分类为做动画号、拆频道、接商单代工，播放与报价均来自本人。",
+    "point": "内容能让人留下使用时，爆款涨来的粉留存更高。",
+    "link": "https://x.com/Kainative/status/2126661173844005148"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "90天涨粉计划：从0到10000粉完整路径图",
+    "date": "2026-12-03",
+    "summary": "三阶段各30天：打地基找感觉、分析数据提炼爆款公式、加量系列文准备变现。",
+    "point": "每周固定任务，复制爆款公式比盲目加量更有效。",
+    "link": "https://vocus.cc/article/6ac95c0efd89780001255416"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "3个月X涨粉5188：一周变现破万港币复盘",
+    "date": "2026-12-07",
+    "summary": "曝光493万、收藏2.46万，靠实操教程导流自有AI商店，单周交易额超1万港币。",
+    "point": "先上结果开头、日更教程、主页链接顺畅是变现关键。",
+    "link": "https://x.com/zureA255062/status/2130133652038463772"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "深夜释放自己：在独处时刻整理情绪",
+    "date": "2026-12-10",
+    "summary": "先判断身体累还是情绪堵塞，再选择写情绪、慢呼吸、列明天三件事等具体释放方式。",
+    "point": "不同压力来源对应不同方法，避免半夜无计划加班或冲动沟通。",
+    "link": "http://www.cma-cma.org.cn/news/20261210-86347262.shtml"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "如何消除内耗？6项自测与5步骤止停",
+    "date": "2026-12-01",
+    "summary": "区分抽象反刍与具体反思，提供神经降温、命名念头、拉远视角与最小动作转换步骤。",
+    "point": "先中断反刍，再把能量从想象移回可执行的第一步。",
+    "link": "https://cmoneylearning.com.tw/%e5%a6%82%e4%bd%95%e6%b6%88%e9%99%a4%e5%85%a7%e8%80%97%ef%bc%9f6%e9%a0%85%e8%87%aa%e6%b8%ac%e8%be%a8%e8%ad%98%e5%8f%8d%e8%8a%bb%e6%80%9d%e8%80%83%ef%bc%8c5%e6%ad%a5%e9%a9%9f%e6%ad%a2%e5%81%9c%e8%88%87/"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "道理都懂还会内耗？5种随时可用调节方法",
+    "date": "2026-11-24",
+    "summary": "90秒情绪急救、5分钟微减压、睡前心理关机、3段式沟通与危机自查。",
+    "point": "情绪峰值约90秒，稳住呼吸接纳后即可恢复理性，避免决策。",
+    "link": "https://www.thepaper.cn/newsDetail_forward_34549261"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "停止精神内耗：6个简单好用的情绪调节方法",
+    "date": "2026-11-18",
+    "summary": "5秒抽离法、正念呼吸、微目标行动、渐进式肌肉放松，区分能解决与不能掌控的事。",
+    "point": "用真实感官体验打断负面循环，能解决就行动，不能改变便释怀。",
+    "link": "https://www.dzjkb.org.cn/dazhongkepu/dazhongkepu/4bce264447dcb2584445f296a0392dfa.html"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "情绪内耗心很累？情绪降溫法7步骤",
+    "date": "2026-11-17",
+    "summary": "识别情绪按下暂停、接纳而非对抗、辨识表达感受、调整认知、厘清期待并付诸行动。",
+    "point": "情绪没有对错，关键是学会与情绪和平相处而非被左右。",
+    "link": "https://helloyishi.com.tw/mental-health/stress-management/7-steps-to-cool-down-your-emotions/"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "容易内耗的人尽早做这1件事：建立情绪安抚清单",
+    "date": "2026-10-30",
+    "summary": "识别感受后了解什么安抚方式最有效，用调节灵活性试方法并记录真正有帮助的。",
+    "point": "先暂停、把感受说清楚、寻找合适陪伴，等情绪缓过来再处理事情。",
+    "link": "https://www.xinli001.com/index.php/info/100506695"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "咨询副业：如何在职启动而不辞职",
+    "date": "2026-11-16",
+    "summary": "先看合同，再卖一个窄服务（30分钟通话、书面回答或文档审核）给已信任的人。",
+    "point": "保持小而有边界，避开雇主竞争对手与保密信息。",
+    "link": "https://paydm.app/blog/consulting-side-hustle"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "用已有专长启动副业：无需先辞职",
+    "date": "2026-12-07",
+    "summary": "76%千禧一代在质疑职业路径，近三分之二工作者在找额外收入；用现有技能测试小offer。",
+    "point": "先审查合同，选择时间可承受的交付形式，保护主业表现。",
+    "link": "https://www.embracechange.nyc/blog/how-to-start-a-side-business-using-expertise-you-already-have"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "从企业到顾问：如何赢得第一个客户",
+    "date": "2026-05-14",
+    "summary": "可把现有雇主变成首个客户，或先做侧边过渡，用工资作安全网直到收入匹配。",
+    "point": "透明沟通改变结构，先拿真实客户数据再决定是否全职。",
+    "link": "https://www.liveplan.com/blog/starting/become-business-consultant"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "全职工作同时启动咨询业务的实用路线图",
+    "date": "2026-09-11",
+    "summary": "先审查协议，选具体问题，用可维持的时间表，先服务1-2个客户积累经验。",
+    "point": "不需要先辞职，用主业收入给自己测试和优化offer的时间。",
+    "link": "https://blog.betheherostudios.com/how-to-start-a-consulting-business-while-working-full-time/"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "15+年企业经验转组合职业：教练/咨询/顾问起点",
+    "date": "2026-12-03",
+    "summary": "评估技能、热情、财务跑道，在职测试一个主offer；多数客户从侧边开始。",
+    "point": "选一条路径（保持企业+侧边、侧边到组合、或直接过渡），先验证需求。",
+    "link": "https://www.linkedin.com/pulse/15-years-corporate-ready-portfolio-career-coaching-kenyon-muir-npc8e"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "用日职技能启动咨询副业：2026费率参考",
+    "date": "2026-11-09",
+    "summary": "营销咨询75-200美元/小时，运营100-175美元/小时；先1-2个客户，避免与雇主冲突。",
+    "point": "无需库存或认证，结构化知识+沟通+付费客户即可启动。",
+    "link": "https://hustlerslibrary.com/how-to-start-a-consulting-side-hustle-using-your-day-job-skills/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Google Gemini企业智能体全球上线，可调用OpenAI与Anthropic模型",
+    "date": "2026-12-09",
+    "summary": "Gemini agent可执行多步骤任务，支持Claude模型，OpenAI模型下周预览；引入Minis自定义助手。",
+    "point": "企业可在同一平台选用三家前沿模型，匹配任务复杂度与成本。",
+    "link": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Google将OpenAI和Anthropic模型接入Gemini Agent",
+    "date": "2026-12-10",
+    "summary": "业务可创建专用智能体，跨研究、分析、编码与媒体执行，优化于Gemini 4 Neon。",
+    "point": "单一提示窗口结合业务上下文与可复用技能完成复杂工作。",
+    "link": "https://analyticsindiamag.com/ai-news/google-brings-openai-and-anthropics-models-to-gemini-agent"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Anthropic与OpenAI将前沿AI推入网络防御",
+    "date": "2026-12-10",
+    "summary": "Anthropic Project Glasswing用Claude扫描零日漏洞，OpenAI Daybreak项目给安全伙伴早期访问。",
+    "point": "从发现漏洞转向足够快地响应，已在Firefox等大型代码库应用。",
+    "link": "https://www.artificialintelligence-news.com/news/capgemini-anthropic-openai-frontier-ai-cyber-defence/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "AI公司安全指数：多数前沿实验室评分下降",
+    "date": "2026-12-10",
+    "summary": "Winter 2026 AI Safety Index显示Anthropic最高仅C，OpenAI大幅下降，专家警告安全准备不足。",
+    "point": "评估框架、存在性规划与现实危害，呼吁更认真对待减缓竞赛。",
+    "link": "https://mashable.com/tech/ai-safety-report-claude-chatgpt-grok"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Google开放Gemini Agent给对手模型：Claude已可用，OpenAI下周",
+    "date": "2026-12-10",
+    "summary": "全球推出，管理员可选择Claude Opus/Sonnet 5.5，简单任务路由到更便宜模型。",
+    "point": "完成后将成为唯一同时提供三家闭源领先模型的云平台。",
+    "link": "https://computing.net/google-opens-its-gemini-agent-to-rival-ai-models-from-anthropic-and-openai/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "OpenAI公布单次查询能耗：中位数0.33 Wh",
+    "date": "2026-12-09",
+    "summary": "中位ChatGPT/Codex查询用电0.33 Wh、水0.002 mL，均值2.9 Wh，引发方法论争议。",
+    "point": "数据排除训练能耗，便于比较推理成本但需完整生命周期视角。",
+    "link": "https://aibriefing.dev/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
     "title": "Google重申：AEO与GEO仍是SEO，无需特殊文件或标记",
     "date": "2026-12-07",
     "summary": "Google官方指导明确优化生成式AI搜索就是优化搜索体验，仍属SEO，不需要llms.txt、特殊Markdown或额外schema。",
