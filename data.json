@@ -1,5 +1,266 @@
 [
   {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "Google官方：AI Overviews仍是SEO，5项实操建议+Search Console新增AI点击数据",
+    "date": "2026-12-01",
+    "summary": "Danny Sullivan于12月1日明确AI功能基于核心排名系统，SEO指南依然有效；同时推出AI点击/CTR报告与Favorites功能。",
+    "point": "发布独特第一手经验+多模态内容+社交参与+Favorites；先检查Search Console AI报告，再优化问题式标题与前载答案。",
+    "link": "https://snezzi.com/blog/google-ai-search-conversation/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "2026年Google搜索变化全梳理：10次更新+62项文档改动，GEO仍=SEO",
+    "date": "2026-12-08",
+    "summary": "从1月到12月，Google完成多次核心/垃圾更新，12月1日加入AI点击报告，并重申优化生成式AI仍是SEO。",
+    "point": "关注11月核心更新与12月预告；用Search Console AI数据追踪，优先独特专业内容而非特殊文件。",
+    "link": "https://papereagleai.com/news/google-search-2026-seo-aeo-geo-changes.html"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "Search Engine Journal：Search Console正式拆分AI Overviews点击与CTR",
+    "date": "2026-12-01",
+    "summary": "全球站点可查看AI功能点击与CTR，AI查询组与impression share陆续上线。",
+    "point": "50%站点AI CTR高于整体搜索；用新报告对比AI与传统点击，优先优化被引用页面。",
+    "link": "https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "AI Mode使用量同比暴增478%，AI Overviews成主要入口",
+    "date": "2026-12-02",
+    "summary": "Similarweb数据显示10月AI Mode占Google搜索6.8%，56%会话从AI Overviews prompt box启动。",
+    "point": "优化AI Overviews可见性即可带动AI Mode流量；关注自动展开变化对入口的影响。",
+    "link": "https://searchengineland.com/google-ai-mode-usage-jumps-ai-overviews-503539"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "中国外骨骼机器人加速出海：迈步等企业海外营收占比约1/3",
+    "date": "2026-12-08",
+    "summary": "人民日报海外版等报道，中国外骨骼在康养领域受海外关注，迈步累计销量超万台，海外收入占比约三分之一。",
+    "point": "康复出海从单品向解决方案+本地服务转型；关注东南亚/欧美渠道与售后能力建设。",
+    "link": "http://finance.sina.com.cn/roll/2026-12-08/doc-inkcktpw2897031.shtml"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "Google解释结构化数据如何进入AI Mode：先建索引实体再被引用",
+    "date": "2026-12-04",
+    "summary": "Search Central Live Zurich幻灯片显示，AI Mode不直接读取原始JSON-LD，而是通过索引实体支持回答。",
+    "point": "继续做好高质量结构化数据（购物/评论/事件），它同时服务传统搜索与AI Mode；无需特殊AI schema。",
+    "link": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "Max：13年100粉，7周涨到近8万粉并收到首笔$9013分成（完整playbook）",
+    "date": "2026-12-10",
+    "summary": "MaximLevoshin公开从约100粉到近8万的详细步骤：4行置顶简介、日更多条、复制爆款格式、回复所有人。",
+    "point": "置顶清晰自我介绍+真实生活主题+快速迭代爆款格式+每条必回；先开通收益再爆。",
+    "link": "https://x.com/MaximLevoshin/status/2131033487687774224"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "司徒K深度拆解X快速涨粉的8种打法：3天净增2.3万粉案例",
+    "date": "2026-12-06",
+    "summary": "调研27位博主与4000+帖，提炼实操教程、行业经验、工具筛选等8种涨粉方法。",
+    "point": "先选可执行内容类型（教程/实测），再用评论/引用/连载让人看见并关注。",
+    "link": "https://x.com/situking/status/2129767616332112366"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "研究10位万粉博主：涨粉转折点几乎都是长文",
+    "date": "2026-12-10",
+    "summary": "EmanuelXuZz整理10位中英文博主，从0到1万平均54天，长文是主要涨粉来源。",
+    "point": "短帖露脸，长文成交关注；定位要窄而具体，把专业翻译成小白能用的教程。",
+    "link": "https://x.com/EmanuelXuZz/status/2131292857419891190"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "精译Max英文区复盘：7周8万粉+9013美元，给简中创作者降焦虑",
+    "date": "2026-12-11",
+    "summary": "浮来Flo完整翻译并批注Max的起号路径：冷启动基建、内容迭代与变现规则。",
+    "point": "蓝标+4行置顶+每天围绕三个真实主题发帖；用AI找趋势但不代写内容。",
+    "link": "https://x.com/fulaiflo/status/2131330262034194537"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "90天涨粉计划：从0到10000粉的完整路径图",
+    "date": "2026-12-03",
+    "summary": "匠选科技给出三阶段90天计划：打地基、放大、变现准备。",
+    "point": "前30天重在找到节奏与定位，而非追粉；用爆款公式复制并加入短视频。",
+    "link": "https://vocus.cc/article/6ac95c0efd89780001255416"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "如何消除内耗？6项自测+5步骤止停反刍思考",
+    "date": "2026-12-01",
+    "summary": "从脑科学解释反刍，提供神经降温、命名故事、拉远视距等实证步骤，并附免费咨询申请。",
+    "point": "先觉察身体信号降温，再给念头命名拉开距离；压抑会触发白熊效应，不如观察后转换。",
+    "link": "https://cmoneylearning.com.tw/%e5%a6%82%e4%bd%95%e6%b6%88%e9%99%a4%e5%85%a7%e8%80%97%ef%bc%9f6%e9%a0%85%e8%87%aa%e6%b8%ac%e8%be%a8%e8%ad%98%e5%8f%8d%e8%8a%bb%e6%80%9d%e8%80%83%ef%bc%8c5%e6%ad%a5%e9%a9%9f%e6%ad%a2%e5%81%9c%e8%88%87/"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "心理师教你停止反覆想的7个方法",
+    "date": "2026-12-01",
+    "summary": "基于CBT/ACT/自我慈悲，给出辨认信号、区分事实、限制思考时间、自我慈悲等7步。",
+    "point": "把能量从想象移回行动；设立每日“烦恼专区”并练习把注意力拉回当下。",
+    "link": "https://www.psymap.cc/blog/reduce-mental-overthinking-7-tips"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "停止精神内耗，先关掉脑子里那三台发动机",
+    "date": "2026-12-07",
+    "summary": "把“我应该”换成“我选择”，并给出设时间、写下来、用动作打断三条实用方法。",
+    "point": "允许自己想10分钟再停；身体一动就能打断反刍；具体化“放过自己”的动作。",
+    "link": "https://www.toutiao.com/article/7716567885363069449/"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "为什么“不要想”反而想得更多：思考抑制与反刍应对",
+    "date": "2026-12-09",
+    "summary": "日文诊所文章解释白熊效应，建议觉察后命名并预约思考时间，而非强行压制。",
+    "point": "注意到“又开始反刍了”即可，不必赶走念头；用“今晚能做的事”三问判断是否值得继续想。",
+    "link": "https://www.shigoto-kokoro-clinic.com/2026/12/09/why-thought-suppression-backfires/"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "三招识别责任越界，摆脱过度负责的精神内耗",
+    "date": "2026-12-02",
+    "summary": "提供责任分类清单、课题分离三问、10-15-30观察法等工具，帮助职场人建立边界。",
+    "point": "先列“必须负责/可协助/不应兜底”；延迟反应窗口避免冲动揽责。",
+    "link": "https://www.familydoctor.cn/article/shibie-zeren-yuejie-21325.html"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "Consulting as a side hustle: how to start without quitting your job",
+    "date": "2026-11-16",
+    "summary": "先查劳动合同，再卖一个窄的有界offer（30分钟通话或文档审阅）给已信任的人。",
+    "point": "先小范围验证需求与定价，避免竞争客户与机密信息；用主业现金流支撑实验。",
+    "link": "https://paydm.app/blog/consulting-side-hustle"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "How To Start A Consulting Business While Working Full Time（Nate Woodbury）",
+    "date": "2026-12-10",
+    "summary": "建议在职期间积累客户与收入，建立6个月储蓄后再考虑全职转型。",
+    "point": "先拿真实客户数据验证offer，再决定离职时机；夜间/周末可起步。",
+    "link": "https://www.linkedin.com/pulse/how-start-consulting-business-while-working-full-time-nate-woodbury-fgq1c"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "How To Start A Side Business Using Expertise You Already Have",
+    "date": "2026-12-07",
+    "summary": "Glassdoor与Monster数据显示多数职场人在考虑第二曲线；用现有专业启动低成本副业。",
+    "point": "先审合同，再选择时间匹配的交付形式；主业绩效保护是底线。",
+    "link": "https://www.embracechange.nyc/blog/how-to-start-a-side-business-using-expertise-you-already-have"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "How to Start a 6-Figure Solo Consulting Business WITHOUT Quitting Your Job",
+    "date": "2026-09-23",
+    "summary": "YouTube视频：先从现有经验提炼问题，用小项目验证需求与定价，再考虑全职。",
+    "point": "需求先行，用在职收入争取时间；第一个客户用来收集数据优化offer。",
+    "link": "https://www.youtube.com/watch?v=DJXcRIgeAH8"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "How to Start a Consulting Side Hustle Using Your Day Job Skills",
+    "date": "2026-11-09",
+    "summary": "给出2026年常见咨询时薪区间（营销75-200，运营100-175），并强调先查合同。",
+    "point": "把日工作中解决的问题产品化；从高意向小范围客户开始。",
+    "link": "https://hustlerslibrary.com/how-to-start-a-consulting-side-hustle-using-your-day-job-skills/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "OpenAI发布GPT-6.3 Astra：原生音频视频理解 + 24小时Persistent模式",
+    "date": "2026-12-11",
+    "summary": "新旗舰模型在ChatGPT/Codex/API上线，价格不变（$8/$40），支持原生视听并增加长时间自主任务。",
+    "point": "多模态理解大幅提升，Persistent模式适合复杂迁移与长任务；Plus用户用量翻3倍。",
+    "link": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "数学大战：OpenAI发布Lean证明回应Anthropic的开放问题声明",
+    "date": "2026-12-12",
+    "summary": "Anthropic数学家声称用Claude解决多个开放问题后，OpenAI发布可验证的Lean证明，部分已获外部确认。",
+    "point": "AI在形式化数学上的竞争加速；关注可验证证明而非仅声明。",
+    "link": "https://www.yahoo.com/news/science/articles/math-war-erupts-openai-undercuts-002000093.html"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Anthropic内部Model 7：无CoT推理能力大幅跃升，风险报告更新",
+    "date": "2026-12-11",
+    "summary": "VentureBeat报道Model 7在静默推理与数学上远超公开模型，公司暂停进一步内部扩展。",
+    "point": "前沿模型能力已超人类控制预期；关注Anthropic的pacing策略与风险评级上调。",
+    "link": "https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Axios：Anthropic可能成为“唯一公司”供应超级智能？",
+    "date": "2026-12-13",
+    "summary": "内部讨论Anthropic作为unicompany的可能，Amodei谈合并选项；同时Model 7引发安全担忧。",
+    "point": "关注集中风险与开源vs闭源博弈；Amodei公开支持谨慎推进。",
+    "link": "https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "研究：OpenAI、Google、Anthropic共享大量数据供应商（1950条关系）",
+    "date": "2026-12-13",
+    "summary": "arXiv论文映射1386家公司的数据供应链，三大实验室重叠远超预期，移除20家核心供应商影响29.4%链接。",
+    "point": "数据供应链高度集中，是潜在脆弱点；关注供应商依赖与韧性。",
+    "link": "https://shattered.io/openai-google-anthropic-shared-ai-data-suppliers-1950-links-1386-firms-dec-13/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Jaan Tallinn警告：市场压力让AI公司“鲁莽向前冲”",
+    "date": "2026-12-13",
+    "summary": "Anthropic早期投资者认为Amodei想平衡安全与市场领先，但外部压力推动快速迭代。",
+    "point": "安全与竞争的张力持续；关注内部风险报告与公开政策立场。",
+    "link": "https://www.firstpost.com/tech/reckless-to-rush-ahead-jaan-tallinn-anthropics-first-major-investor-questions-ai-industrys-focus-on-growth-over-safety-14066382.html"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "中国康复机器人出海：傅利叶等企业海外销售额翻倍，脑机接口试水海外",
+    "date": "2026-12-01",
+    "summary": "第一财经等报道中国成全球最大康复机器人出口国之一，傅利叶海外合作近7年，销售额去年翻倍。",
+    "point": "从产品出口转向解决方案+本地合作；关注东南亚新兴市场与准入壁垒破解。",
+    "link": "https://www.yicai.com/news/103182603.html"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "东方证券：骨科耗材出海靠本地渠道，三友医疗等验证欧洲院端路径",
+    "date": "2026-12-06",
+    "summary": "报告指出欧美市场渠道建设是关键，三友医疗通过并购实现持续中标。",
+    "point": "出海成功取决于本地销售团队与临床服务，而非单纯产品出口。",
+    "link": "https://news.futunn.com/hk/post/1006623300/orient-securities-establishing-a-foothold-in-european-and-american-markets"
+  },
+  {
     "cat": "weekly",
     "tag": "周报 · 总览",
     "title": "本周内容收集周报（2026-12-06 ~ 2026-12-13）",
