@@ -1,1 +1,11 @@
-PLACEHOLDER_FULL_CONTENT
+[
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "GEO Checklist更新：36步获取AI搜索引用（12月15日版）",
+    "date": "2026-12-15",
+    "summary": "6阶段清单强调先测基线、爬虫访问、可引用内容、事实一致与站外提及；Bing从12月15日起提供临时偏好设置。",
+    "point": "AEO=GEO=SEO；优先测量+允许OAI-SearchBot/PerplexityBot，忽略llms.txt。",
+    "link": "https://llmpulse.ai/blog/geo-checklist/"
+  }
+]
