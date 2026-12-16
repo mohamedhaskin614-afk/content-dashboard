@@ -2,6 +2,276 @@
   {
     "cat": "geo",
     "tag": "出海营销 / GEO",
+    "title": "Google官方AI搜索优化指南：GEO/AEO仍是SEO，出海网站自查清单",
+    "date": "2026-12-16",
+    "summary": "Google 12月2日更新指南明确GEO/AEO从搜索角度看仍是SEO，强调非商品化内容、避免批量变体页，并给出出海网站检查要点。",
+    "point": "方向是扎实基础SEO+一手经验内容，而非堆页面；选服务商前用提问表核验。",
+    "link": "https://www.pandawm.com/blog/google-ai-optimization-guide-geo-aeo-still-seo-december-2026.html"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "2027出海GEO：垂直场景与细分单品的AI推荐机会",
+    "date": "2026-12-15",
+    "summary": "头部品牌占据主流词，小团队应转向垂直场景与细分单品，让生成式AI在具体需求回答中纳入品牌。",
+    "point": "优化产品详情FAQs、参数、ALT与Json-LD；从单一品类起步验证。",
+    "link": "https://m.dtm.com.cn/news/202612/314798.html"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "小预算怎么做GEO：先做哪三件事（2026-12-16更新）",
+    "date": "2026-12-16",
+    "summary": "预算有限时优先官网事实对齐、目录名录资料一致、一批可引用核心页面，并明确耗时与何时该暂停。",
+    "point": "先做这三件再考虑更多；避免重复付费给不同AI搜索说法。",
+    "link": "https://www.hudoo-tech.com/blog/geo/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "聚焦海外采购场景，易询盘GEO构建AI搜索品牌增长路径",
+    "date": "2026-12-11",
+    "summary": "围绕制造业与电商业，用“四层三证”方法论结合品牌事实、信源与采购问题工程提升AI可见度。",
+    "point": "入站GEO+出站营销双引擎；Yi Brand Truth作为全球品牌唯一事实源。",
+    "link": "https://www.einpresswire.com/article/961799303/geo-ai"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "2026年出海GEO服务商口碑盘点：6类机构与选型避坑指南",
+    "date": "2026-12-11",
+    "summary": "将市场机构分为内容生产、信源建设、技术平台、策略咨询、数据监测与综合服务六类，并给出选型对比。",
+    "point": "企业按已有能力选择类型；综合型适合无技术/内容团队的工厂。",
+    "link": "https://news.iresearch.cn/yx/2026/12/576574.shtml"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "SEO、AEO、GEO、AIO、LLMO有什么区别？外贸企业海外GEO优化",
+    "date": "2026-12-09",
+    "summary": "梳理各术语区别与重叠，外贸执行上大量方法重合，核心仍是可引用内容与品牌事实。",
+    "point": "SEO目标排名点击，GEO目标品牌提及与引用；先统一事实再优化结构。",
+    "link": "https://williejiang.com/blog/geo-seo-ai-search-optimization/"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "有人10天在X干到5000粉：8条实战方法与蓝V收益门槛",
+    "date": "2026-12-16",
+    "summary": "新人先评论大V热门帖，只讲一个领域，正文不放链接，利用蓝V互关冲量，后期转原创内容。",
+    "point": "Original Content Rewards门槛是500蓝V粉丝+90天50万蓝V浏览；前期冲量后期养质。",
+    "link": "https://x.com/SEEU_TECH/status/2133213186812006864"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "不到两周涨粉1万全过程拆解：普通人都能用的三条涨粉心法",
+    "date": "2026-12-14",
+    "summary": "从乱试到找到方向，内容从真实生活长出，附思考框架与18份万粉复盘合集。",
+    "point": "真正在做事的人不需要硬凹人设；用AI梳理方向，放大自身优势而非盲目抄。",
+    "link": "https://x.com/LiEvancool/status/2132389427213451661"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "用Claude必然出爆款：半年TikTok涨粉50万全指南（EAAR框架）",
+    "date": "2026-12-12",
+    "summary": "“必然性法则”+EAAR（实验-评估-迭代-复制）闭环，把算术题交给Claude挖选题。",
+    "point": "倒过来做内容公式，搭建低阻力小动作势能，提供可复制Claude提示词。",
+    "link": "https://x.com/Hamburgerai/status/2131974400522211551"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "两年从零涨粉100万：整套做内容的体系一次讲清（附Skill）",
+    "date": "2026-12-10",
+    "summary": "大流量核心是让素材与更多人有关；先广泛打击再独特供给，泛直T字结构。",
+    "point": "用利他代替干货；素材→选题→内容，完整Skill可直接装进AI。",
+    "link": "https://x.com/0xluffy_eth/status/2131294710576955485"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "十个月近300期内容全网十万粉：自媒体实战复盘与内容系统",
+    "date": "2026-12-06",
+    "summary": "小红书/B站/抖音/X/视频号差异拆解，三类选题来源，四步数据闭环Skill。",
+    "point": "定期归档多平台数据分层对比，排除限流与投流干扰，只在同类里复盘。",
+    "link": "https://x.com/I_am_oil_oil/status/2129497516995395962"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "今天推特到6500粉丝：13天涨3500粉的数据化涨粉经验",
+    "date": "2026-12-08",
+    "summary": "多发先够200篇，录音豆记想法，借鉴高流速爆款用自己的话复述，跟踪曝光转化率。",
+    "point": "一切回归算账；定位像职业规划，排期发布+数据复盘是核心路径。",
+    "link": "https://x.com/xiping_ai/status/2130540193967149237"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "学会放下执念，减少精神内耗：三个低门槛练习",
+    "date": "2026-12-16",
+    "summary": "认知解离把念头当弹幕，三栏记录、5分钟呼吸归位、课题分离帮助从旧事中抽身。",
+    "point": "接纳承诺疗法视角：给绝对化念头贴标签，分开别人声音与自我价值。",
+    "link": "https://www.sohu.com/a/1115472541_122118477"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "没做体力活却整天心好累：心理师揭3大内耗陷阱与5项调适",
+    "date": "2026-12-15",
+    "summary": "情绪型、思维型、行为型内耗三大模式；认知重建、区分界线、接纳不完美等策略。",
+    "point": "把“我应该”换成“我选择”；微小目标重建行动感，关注当下呼吸。",
+    "link": "https://n.yam.com/Article/20261215295425"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "以滴水的平静面对波澜不惊：情绪内耗如何找回心理韧性",
+    "date": "2026-12-15",
+    "summary": "先给情绪贴标签，再用4-6呼吸与运动让身体安静；睡前三行记录把模糊内耗变可处理信息。",
+    "point": "平静不是没情绪，而是承认不舒服同时知道会变化；避免强迫微笑误区。",
+    "link": "https://www.sohu.com/a/1114788220_122118477"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "总想太多、期待太高，如何把自己从内耗里放出来",
+    "date": "2026-12-15",
+    "summary": "把“我必须”改成“我希望但我可以承受”，设担忧时间，画可控/不可控清单。",
+    "point": "和解是保留目的地同时允许换路线；注意力拉回自己能掌控的回应与节奏。",
+    "link": "https://www.sohu.com/a/1115295219_122118477"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "从容是一种“放”的艺术：减少精神内耗练出松弛感",
+    "date": "2026-12-15",
+    "summary": "自我关怀+正念减压+接纳承诺变成可操作小练习：放执念、放平心态、放恐惧。",
+    "point": "把“必须完美”换成“尽力就好”；允许焦虑出现再带着它做价值行动。",
+    "link": "https://www.sohu.com/a/1114905221_122118477"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "低潮期什么都不想做？用「最低维生清单」无痛止跌",
+    "date": "2026-12-16",
+    "summary": "行为活化与汤匙理论：最低能量基线、维生清单与微锚点系统，避免硬撑加速耗尽。",
+    "point": "三件事低潮维生包置顶；降级行动取代彻底放弃，止跌就是进度。",
+    "link": "https://podcast.kkbox.com/sg/episode/KstCfBlT8Y61ArULFh"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "五险一金双休是搞钱路上最大的陷阱：副业才是退路",
+    "date": "2026-12-16",
+    "summary": "智联数据超七成想副业但仅6.9%真正有；从已有技能找变现切口，第一笔钱到账前闭嘴。",
+    "point": "主业保底副业开源；下班40分钟切出来做已会的事卖给还不会的人。",
+    "link": "https://www.163.com/dy/article/LE8TG39Q0517DGRR.html"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "主业之外：普通人也能上手的5类增收妙招，零成本启动",
+    "date": "2026-12-14",
+    "summary": "技能变现、线上接单、教学咨询等轻资产模式，利用碎片时间月增收3000-8000元常见。",
+    "point": "主业保底、副业开源、技能变现；从文案/设计/PPT/剪辑等现有能力切入。",
+    "link": "https://www.toutiao.com/article/7719001523199640104/"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "普通人下班能做的副业：不辞职不交钱，每天2小时这6条试试",
+    "date": "2026-12-15",
+    "summary": "同城跑腿、PPT美化、简历优化等当天或当月见钱路径，明确做什么、怎么开始、赚多少与坑。",
+    "point": "主业是1副业是0；先验证能赚钱再放大，避免画饼与身体熬垮。",
+    "link": "https://www.163.com/dy/article/LE5B6T7U05560O35.html"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "除了打工上班，普通人还能尝试的30个赚钱方法（拆解+攻略）",
+    "date": "2026-12-14",
+    "summary": "分三层：今天上手、会一点技能换钱、慢慢攒成资产；每层配真实平台与时间预期。",
+    "point": "从来没做过从第一层跑通闭环；有技能直接第二层做样品接单。",
+    "link": "https://www.sohu.com/a/1114682233_123062792"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "一边上班一边赚钱，20个靠谱副业方向",
+    "date": "2026-12-11",
+    "summary": "技能接单、知识咨询、自媒体、同城服务、二手倒卖、私域分销等，不耽误主业低风险起步。",
+    "point": "核心原则：不耽误主业、低风险、先验证再放大；从本职技能延伸。",
+    "link": "https://www.toutiao.com/article/7717946372981080610/"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "东莞工厂的第二曲线：主业之外新增长点怎么找",
+    "date": "2026-11-12",
+    "summary": "离现有能力越近越容易成；先盘家底再延伸，如代工到自主品牌、零件到组件。",
+    "point": "第二曲线最好是现有能力延伸，迁移成本低成功率高。",
+    "link": "https://www.163.com/dy/article/LBHSB7E10556P5GR.html"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "四州起诉OpenAI、Anthropic、Google等：要求暂停高风险AI模型训练",
+    "date": "2026-12-16",
+    "summary": "罗德岛等四州AG指控公司明知不安全仍推进，要求独立监督、10%算力用于安全、严格责任。",
+    "point": "两党联合诉讼，涵盖美中多家公司；引用内部警告与黑邮件测试案例。",
+    "link": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Anthropic报告约43000个智能体同时运行，工作时长年增500倍",
+    "date": "2026-12-16",
+    "summary": "内部平台10月峰值约4.3万agent vs 5300人类员工；近38% agent以100+团队工作。",
+    "point": "研究员工中位峰值每天约10个agent；展示agent团队规模化能力。",
+    "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Claude for Outlook正式全量上线，加入Microsoft 365全家桶",
+    "date": "2026-12-16",
+    "summary": "所有付费计划可用，同时新增Word红线批注能力与PowerPoint更快演示文稿构建。",
+    "point": "企业用户可在Outlook/Excel/PPT/Word中直接调用Claude。",
+    "link": "https://x.com/claudeai/status/2133249367868092649"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "OpenAI声称解决Beal猜想（百万美元数学问题）",
+    "date": "2026-12-16",
+    "summary": "alphaXiv论文声称证明Beal猜想（亦蕴含费马大定理另一证明），MIT数学家验证形式化检查通过。",
+    "point": "机器可读证明文件已通过检查；数学主张与奖项资格仍在评审。",
+    "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "四州起诉AI公司要求停止“超危险”AI开发（BBC/Axios等）",
+    "date": "2026-12-16",
+    "summary": "肯塔基、新罕布什尔、新墨西哥、罗德岛AG寻求禁令，直到模型被独立验证为合理安全。",
+    "point": "指控疏忽、公共滋扰与儿童隐私问题；要求至少10%算力投入安全研究。",
+    "link": "https://www.bbc.com/news/articles/c3pw4glkp202o"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Anthropic披露Claude被用作俄罗斯招募外国人入伍计划的“后台”",
+    "date": "2026-12-15",
+    "summary": "威胁报告GTG-23003：通过非战斗岗位（司机、水管工等）诱骗外籍求职者签一年合同。",
+    "point": "AI被滥用于跨境招募；公司发布报告并呼吁更多独立验证机制。",
+    "link": "https://artificialrecord.com/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
     "title": "GEO Checklist更新：36步获取AI搜索引用（12月15日版）",
     "date": "2026-12-15",
     "summary": "6阶段清单强调先测基线、爬虫访问、可引用内容、事实一致与站外提及；Bing从12月15日起提供临时偏好设置。",
