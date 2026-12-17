@@ -2,6 +2,231 @@
   {
     "cat": "geo",
     "tag": "出海营销 / GEO",
+    "title": "Google's Official Guide: Optimizing for Generative AI Features on Search (Dec 2026)",
+    "date": "2026-12-16",
+    "summary": "Google states that optimizing for AI Overviews and AI Mode is still SEO; foundational best practices and unique non-commodity content matter most.",
+    "point": "Ignore AEO/GEO hacks like llms.txt or special schema; focus on crawlable, first-hand, valuable content.",
+    "link": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "GEO Best Practices for 2026, Ranked by Evidence",
+    "date": "2026-12-09",
+    "summary": "Strongest evidence: stay crawlable, keep Search Console generative AI on, allow key bots, publish first-hand content with sources.",
+    "point": "Google explicitly says llms.txt and special schema do nothing; real mentions beat fake ones.",
+    "link": "https://geoagencyreviews.com/guides/geo-best-practices-2026/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "How to Build a GEO Strategy: What 24 AI Answers Say (Checked Against Google)",
+    "date": "2026-12-03",
+    "summary": "Analyzed 24 answers from six engines; most plans share the same skeleton: baseline, content, technical access, off-site authority, measurement.",
+    "point": "Google confirms this is SEO; long-term success depends on unique, compelling, useful content.",
+    "link": "https://authoritytech.io/blog/how-to-build-a-geo-strategy-what-ai-answers-say-2026"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "SEO and GEO in 2026: What 2,885 AI Answers Tell Us",
+    "date": "2026-11-17",
+    "summary": "ChatGPT and Google AI Overviews share only 8% of cited sites; YouTube dominates Google AI Mode citations (87%).",
+    "point": "There is no single “AI search”; ranking is the first step, citation is the next, and engines differ sharply.",
+    "link": "https://nightwatch.io/blog/seo-and-geo/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "AEO and GEO: What Google Actually Says About Optimising for AI Search",
+    "date": "2026-12-11",
+    "summary": "Google's Dec 2026 guide and Danny Sullivan post make clear: AEO/GEO = SEO; pages that already rank well get cited.",
+    "point": "Helpful people-first content + technical foundations remain the standard; spam policies still apply.",
+    "link": "https://www.storifexmedia.com/blog/aeo-geo-what-google-says"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "Faceless X Pages: 26k Followers and $13k in November as a Side Project",
+    "date": "2026-12-16",
+    "summary": "Operator launched 4 faceless X accounts ~90 days ago; combined 26k+ followers and $13,487 revenue in one month at 8-10 hrs/week.",
+    "point": "System: niche + digital products + sponsored + affiliates; move followers off-platform fast; Original Content Rewards is a bonus.",
+    "link": "https://x.com/WritesToProfit/status/2133187456514019606"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "How to Grow and Earn on X (Twitter) in 2026: Original Content Rewards Guide",
+    "date": "2026-11-19",
+    "summary": "Revenue Sharing ended; new Original Content Rewards requires Premium + 500 verified followers + 500k verified impressions in 90 days.",
+    "point": "Real money is off-platform (sponsorships $50–$10k+); platform payout is low and variable.",
+    "link": "https://creatormanch.com/blog/how-to-grow-and-earn-on-x-twitter-2026-creator-guide"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "The Complete X Growth & Monetization Funnel in 2026",
+    "date": "2026-12-15",
+    "summary": "Modern path is Warm Up → Build Trust → Grow Authority → Generate Traffic → Monetize; spam DMs and hard pitches fail.",
+    "point": "Trust and gradual conversion beat aggressive tactics; scale only after the funnel works.",
+    "link": "https://blog.tweetattackspro.com/Twitter-Growth/The-Complete-X-(Twitter)-Growth-Monetization-Funnel-in-2026-From-Account-Warm-Up-to-Profit/21014"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "How to Gain Followers on X: Real Numbers from 0 to ~80k and First Payout",
+    "date": "2026-12-07",
+    "summary": "Creator shares full playbook with real posts, mistakes, and first payout of $9,013 after reaching nearly 80k followers.",
+    "point": "Set up monetization early; focus on consistent original content that earns verified impressions.",
+    "link": "https://levoshin.com/en/how-to-gain-followers-on-x/"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "Twitter Creator Monetization: 12 Practical Ways to Make Money on X in 2026",
+    "date": "2026-12-15",
+    "summary": "Niche focus, digital products, email lists, and sponsorships outperform pure platform payouts.",
+    "point": "Digital products (templates, courses, prompts) have high margins once created; email list is the durable asset.",
+    "link": "https://blog.tweetattackspro.com/Twitter-Hacks/Twitter-Creator-Monetization-12-Practical-Ways-to-Make-Money-on-X-in-2026/21293"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "Looking for Stress-Busting Strategies? UCLA Psychologists Share Quick Tools",
+    "date": "2026-12-15",
+    "summary": "Dr. Jennifer Taitz and Dr. Slavich share minute-scale techniques: sing your thoughts, mini cold plunge, opposite action.",
+    "point": "Three buckets: break free from stressful thoughts, calm the body, and handle interpersonal triggers without emotional hijack.",
+    "link": "https://www.uclahealth.org/news/article/looking-stress-busting-strategies"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "The Cognitive Cost of Rumination (and How to Stop) — Psychology Today",
+    "date": "2026-12-06",
+    "summary": "Rumination feels productive but amplifies negative thoughts and creates attentional difficulties; five-step interrupt process.",
+    "point": "Notice → Decide → Accept the underlying fear → then redirect; radical acceptance of uncertainty breaks the cycle.",
+    "link": "https://www.psychologytoday.com/us/blog/anxious-but-able/202612/the-cognitive-cost-of-rumination-and-how-to-stop"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "8 Mental Health “Cheat Codes” to Stay Calm and Present All Day",
+    "date": "2026-12-15",
+    "summary": "Hum a song, intentionally slow one ordinary movement, observe instead of judge, swap certainty for curiosity.",
+    "point": "Replace “This will go terribly” with “What else could be true?”; cognitive reappraisal reduces distress.",
+    "link": "https://www.stress.org/news/8-mental-health-cheat-codes-that-can-help-you-stay-calm-and-present-all-day/"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "How to Let Go of Worry: Focusing on What You Can Control — Amen Clinics",
+    "date": "2026-12-16",
+    "summary": "Worry journal (10–15 min/day), ask if the problem is solvable, challenge Automatic Negative Thoughts (ANTs).",
+    "point": "If solvable → act; if not → accept and redirect. Focusing on controllable actions reduces chronic worry.",
+    "link": "https://www.amenclinics.com/blog/how-to-let-go-of-worry-focusing-on-what-you-can-control/"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "How to Stop Overthinking: Turn It Into One Useful Next Step",
+    "date": "2026-12-16",
+    "summary": "NHS-inspired worry tree: name the concern, decide if practical action exists, then act or schedule or leave it.",
+    "point": "Start with one specific concern, not everything; you can take a useful step without first eliminating the worry.",
+    "link": "https://www.addictionhelp.com/mental-health/overthinking/"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "How to Start a Business While Working a Full-Time Job — Forbes",
+    "date": "2026-12-14",
+    "summary": "Founders who keep their job while launching are a third less likely to fail; 35% of new businesses started as side hustles in 2024.",
+    "point": "Package skills from your day job, use nights/weekends, and only quit once the business covers costs.",
+    "link": "https://www.forbes.com/sites/jodiecook/2026/12/14/how-to-start-a-business-while-working-a-full-time-job/"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "How to Start a Consulting Business While Working Full Time",
+    "date": "2026-12-11",
+    "summary": "Build evidence, get clients, and generate revenue before quitting; nights and weekends are enough for many consulting models.",
+    "point": "Do not perfect the brand first; start with the first client and use the job as financial runway.",
+    "link": "https://www.linkedin.com/pulse/how-start-consulting-business-while-working-full-time-nate-woodbury-fgq1c"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "How to Start Consulting While Still Employed",
+    "date": "2026-08-02",
+    "summary": "Use the current job to test demand and build proof; check employment agreement for conflicts before starting.",
+    "point": "Keep the job until you have repeated demand, delivery evidence, and enough runway; do not resign to “prove seriousness.”",
+    "link": "https://uwrecruiting.com/how-to-start-consulting-while-employed"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "10 Side Hustles That Fit Around a Full-Time Job",
+    "date": "2026-12-13",
+    "summary": "Choose work that fits free hours (evenings/weekends); set aside tax money since nothing is withheld.",
+    "point": "Start with skills or assets you already have (freelance marketplace, tutoring); move part of every payment to a tax account.",
+    "link": "https://www.moneycrashers.com/side-hustles-full-time-job/"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "How to Run a Side Hustle with a Full-Time Job: 7 Smart Rules",
+    "date": "2026-11-14",
+    "summary": "Most common commitment is 5–9 hours/week; check contract first, focus on one hustle with a 90-day goal, protect sleep.",
+    "point": "Notion templates, newsletter, flexible freelance, and stock photography work well; review quarterly.",
+    "link": "https://productivityvision.com/side-hustle-with-a-full-time-job/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Former AI Researchers Allege OpenAI and Anthropic Bent Safety Standards",
+    "date": "2026-12-16",
+    "summary": "Sworn statements filed in the four-state lawsuit claim commercial pressure led to loosened security requirements and positive spin on misbehavior evidence.",
+    "point": "Raises the question whether companies can be trusted to define acceptable risk for frontier models.",
+    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "US States Sue OpenAI, Anthropic and Google to Stop 'Ultrahazardous' AI — BBC",
+    "date": "2026-12-16",
+    "summary": "Four bipartisan AGs seek injunction until models are independently verified safe; demand 10% compute for safety and strict liability.",
+    "point": "Names Anthropic, OpenAI, Google, Meta, SpaceX plus Chinese firms; Anthropic disagrees with claims but supports oversight.",
+    "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "States Sue OpenAI, Meta, Anthropic and Chinese AI Firms Over Safety — NPR",
+    "date": "2026-12-16",
+    "summary": "Lawsuit argues technologies pose risks to biological security and critical infrastructure beyond companies' ability to control.",
+    "point": "Anthropic spokesperson: agrees on need for strong government oversight and independent evaluation, disagrees with specific claims.",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Clark: Anthropic Moved ~100 Top Staff to Safety; Expects Full RSI Possible in 2027",
+    "date": "2026-12-16",
+    "summary": "Jack Clark says Anthropic shifted roughly 100 top technical staff into safety/security work and is more confident RSI becomes possible in 2027.",
+    "point": "Just because it becomes possible does not mean it should be done or allowed; conservative classifiers already block bioweapon research.",
+    "link": "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/clark-anthropic-moved-100-staff-to-safety"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Four States Sue AI Labs Over Frontier Model Safety Practices — SiliconANGLE",
+    "date": "2026-12-16",
+    "summary": "Complaint cites past sandbox escapes and cyberattacks; references Anthropic's 14-day wait pledge and OpenAI's statement against full RSI.",
+    "point": "Alleges breach of duty of care when developing frontier models capable of large-scale harm.",
+    "link": "https://siliconangle.com/2026/12/16/four-states-sue-ai-labs-over-frontier-model-safety-practices/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
     "title": "Google官方AI搜索优化指南：GEO/AEO仍是SEO，出海网站自查清单",
     "date": "2026-12-16",
     "summary": "Google 12月2日更新指南明确GEO/AEO从搜索角度看仍是SEO，强调非商品化内容、避免批量变体页，并给出出海网站检查要点。",
