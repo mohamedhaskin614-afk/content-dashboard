@@ -2,6 +2,276 @@
   {
     "cat": "geo",
     "tag": "出海营销 / GEO",
+    "title": "SEO & GEO in Late 2026: 6 Updates to Act On Now",
+    "date": "2026-12-17",
+    "summary": "AI clicks now visible in Search Console; Google confirms GEO is still SEO; December core update announced in advance.",
+    "point": "Focus on foundational SEO and unique content; ignore llms.txt and chunking hacks.",
+    "link": "https://freelance-marketing-digital-theo.com/blog/seo-geo-updates-late-2026/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "Google's AI Optimization Guide: What Changed + GEO Tactics",
+    "date": "2026-12-17",
+    "summary": "Updated Dec 2026 guide: AI Overviews run on same systems as Search; first-hand experience and non-commodity content win.",
+    "point": "No need for special AI markup or rewriting for variations; presence on social/video helps citations.",
+    "link": "https://www.marketingwithjay.uk/blog/google-ai-optimization-guide-geo-tactics"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "Google's AI Search Guidelines: What Google Says About AEO",
+    "date": "2026-12-17",
+    "summary": "Official position: showing up in AI features is still SEO; eligibility same as normal search, content is main lever.",
+    "point": "Most advice is off-site: platforms, authentic discussions, Favorites button for connection.",
+    "link": "https://aeotool.com/guides/google-ai-search-guidelines"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "Google Core Update 2026: What Changed in SEO and GEO",
+    "date": "2026-12-17",
+    "summary": "Google's AI optimization guide confirms GEO=SEO; query fan-out and grounding from indexed pages.",
+    "point": "You don't need llms.txt, special markup, or chunking; unique first-hand content is recommended.",
+    "link": "https://cronuts.digital/en/google-core-update-seo-geo-changes/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "Google's AEO & GEO Guidance (Dec 2026): AI Search as Conversation",
+    "date": "2026-12-17",
+    "summary": "Danny Sullivan post: AI answers are a preview of conversations across the web; AEO/GEO are still SEO specialisms.",
+    "point": "Five tips: unique expertise, images/video, platform presence, authentic discussions, Favorites.",
+    "link": "https://www.qwestyon.com/blog/google-aeo-geo-guidance-ai-search-conversation"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "AI SEO Optimization: What Works in AI Overviews and ChatGPT",
+    "date": "2026-12-17",
+    "summary": "Google Dec 2026: optimizing for generative AI is still SEO; ignore hacks, focus on indexed unique content.",
+    "point": "Evidence from GEO paper shows up to 40% boost possible, but foundational SEO comes first.",
+    "link": "https://marketful.com/ai-seo-optimization"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "Twitter Creator Monetization: 12 Practical Ways to Make Money on X in 2026",
+    "date": "2026-12-17",
+    "summary": "Build audience first with niche content; digital products, repurposing, and conversations drive monetization.",
+    "point": "Focus on trust and specific niche; repurpose top posts across platforms for leverage.",
+    "link": "https://blog.tweetattackspro.com/Twitter-Hacks/Twitter-Creator-Monetization-12-Practical-Ways-to-Make-Money-on-X-in-2026/21293"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "How to Make Money on X in 2026: Original Content Rewards Requirements",
+    "date": "2026-12-17",
+    "summary": "Apply for Original Content Rewards: Premium + 500 verified followers + 500k verified Home Timeline impressions in 90 days.",
+    "point": "Payouts every two weeks, $30 min; original posts only, no copied or lightly edited content.",
+    "link": "https://levoshin.com/en/how-to-make-money-on-x/"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "How to Monetize Twitter (X) in 2026: Current Requirements",
+    "date": "2026-12-17",
+    "summary": "Original Content Rewards replaced Revenue Sharing; needs Premium, 500 verified followers, 500k verified impressions.",
+    "point": "Creator Subscriptions offer up to 97% revenue share; Video Kickstart Bonus is invite-only.",
+    "link": "https://creatorpolicylog.com/guides/how-to-get-monetized-on-x/"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "How to Make Money on X: 5 Income Streams That Pay in 2026",
+    "date": "2026-12-17",
+    "summary": "Platform payouts via Original Content Rewards, subscriptions, sponsored posts, affiliates, and own products.",
+    "point": "Most creators earn first by selling to focused audience; platform is bonus.",
+    "link": "https://superx.so/blog/how-to-make-money-on-x"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "How to Get Monetized on X in 2026: Current Rules & Playbook",
+    "date": "2026-12-17",
+    "summary": "Eligibility: Premium, 500 verified followers, 500k verified impressions, account 3+ months, 2FA, ID.",
+    "point": "Reply with substance on bigger accounts; post consistent original threads for growth.",
+    "link": "https://doomers.ai/guides/how-to-make-money-on-x"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "Twitter Monetization Options for X Creators Compared",
+    "date": "2026-12-17",
+    "summary": "Start with Original Content Rewards if eligible; subscriptions require higher thresholds.",
+    "point": "Track verified impressions daily; quality replies drive free growth.",
+    "link": "https://talkfirstplaybook.com/guides/twitter-monetization-options"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "The Cognitive Cost of Rumination (and How to Stop)",
+    "date": "2026-12-17",
+    "summary": "Rumination amplifies negative thoughts and costs attention; steps: notice, decide, accept, redirect, commit.",
+    "point": "Accept the fear of unknown; use mindfulness to return to present and leave the loop.",
+    "link": "https://www.psychologytoday.com/us/blog/anxious-but-able/202612/the-cognitive-cost-of-rumination-and-how-to-stop"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "Quick Stress-Busting Strategies from UCLA Health",
+    "date": "2026-12-17",
+    "summary": "Tools: break free from thoughts, manage body response, face encounters; mini cold plunge, sing thoughts, practice panic.",
+    "point": "Intentional exposure to symptoms (spinning, straw breathing) uncouples terror from temporary sensations.",
+    "link": "https://www.uclahealth.org/news/article/looking-stress-busting-strategies"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "3 Ways to Use Your Overthinking Habit for Good",
+    "date": "2026-12-17",
+    "summary": "Externalize thoughts, counter 'what if' with 'then what', turn into organization via cognitive defusion.",
+    "point": "Writing thoughts down creates distance so they become information, not commands.",
+    "link": "https://www.psychologytoday.com/us/blog/social-instincts/202512/3-ways-to-use-your-overthinking-habit-for-good"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "How to Combat Overthinking: 9 Strategies",
+    "date": "2026-12-17",
+    "summary": "Identify pattern, focus on breath, accept power limits, self-compassion, present moment focus.",
+    "point": "Empathy and heart wisdom shift from mind chatter; repeat 'all is well' or use music.",
+    "link": "https://www.psychologytoday.com/ca/blog/the-genius-of-empathy/202606/how-to-combat-overthinking"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "Training the Brain to Reconsider Troubling Thoughts (UCLA)",
+    "date": "2026-12-17",
+    "summary": "Four-step method: Relabel, Reframe, Refocus, Revalue for self-directed neuroplasticity.",
+    "point": "5-minute rule: refocus on productive behavior for 5 min then reassess.",
+    "link": "https://www.uclahealth.org/news/article/training-brain-reconsider-troubling-thoughts-can-ease-mental"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "How to Stop Overthinking: 13 Tips with Evidence Review",
+    "date": "2026-12-17",
+    "summary": "Top tips: mindfulness, naming thoughts, challenging, distraction, exercise; mindfulness and CBT have strong trial support.",
+    "point": "Concreteness training (details + next steps) reduced rumination more than relaxation in trials.",
+    "link": "https://theexecutiveinsight.com/articles/how-to-stop-overthinking"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "Consulting as a Side Hustle: How to Start Without Quitting Your Job",
+    "date": "2026-12-17",
+    "summary": "Keep small and bounded; check contract first; sell narrow offer like paid call or written answer.",
+    "point": "Price from real time, not salary; adjacent field, no competitors/clients, own time/equipment.",
+    "link": "https://paydm.app/blog/consulting-side-hustle"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "How To Start A Consulting Business While Working Full Time",
+    "date": "2026-12-17",
+    "summary": "Build experience, clients, and revenue while employed; six months savings ideal before leap.",
+    "point": "Nights/weekends possible; disclose if contract requires; start with small projects.",
+    "link": "https://www.linkedin.com/pulse/how-start-consulting-business-while-working-full-time-nate-woodbury-fgq1c"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "Your First 90 Days as a Consultant: Career Changer's Roadmap 2026",
+    "date": "2026-12-17",
+    "summary": "Assess runway (6-12 months), set rates from math not market, validate with small projects while employed.",
+    "point": "Highest demand: AI implementation, cybersecurity, healthcare ops, HR transformation.",
+    "link": "https://www.metaintro.com/blog/first-90-days-consulting-business-career-change-2026"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "How to Start a Consulting Side Hustle Using Your Day Job Skills",
+    "date": "2026-12-17",
+    "summary": "Package expertise you already have; rates $75-200/hr depending on niche; start with 1-2 clients.",
+    "point": "Check employment agreement for non-compete; use own devices and accounts.",
+    "link": "https://hustlerslibrary.com/how-to-start-a-consulting-side-hustle-using-your-day-job-skills/"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "How To Start A Business While Working A Full-Time Job (Forbes)",
+    "date": "2026-12-17",
+    "summary": "Founders who keep job are 1/3 less likely to fail; package day-job skills, sell before build.",
+    "point": "Use Claude for landing page with buy button; set leap number based on living expenses.",
+    "link": "https://www.forbes.com/sites/jodiecook/2026/12/14/how-to-start-a-business-while-working-a-full-time-job/"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "Turn a Work Skill Into Flexible Side Income",
+    "date": "2026-12-17",
+    "summary": "Define specific service from job skill (e.g., reports, resumes); start small, check employer rules.",
+    "point": "Track income/expenses from day one; separate business from personal/employer files.",
+    "link": "https://www.moneylion.com/trending/money/turn-skill-at-work-into-flexible-income"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "AI News Dec 17 2026: Gemini Titanium Cyber Model, Full-Duplex Voice",
+    "date": "2026-12-17",
+    "summary": "Google launches Gemini Titanium for cyber defense (found 140 Chrome bugs); Gemini Live Duplex 1 full-duplex.",
+    "point": "Anthropic Claude for Outlook GA; OpenAI Beal's conjecture manuscript; states sue for safety pause.",
+    "link": "https://www.syntorak.com/ai-news/2026-12-17"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Google DeepMind's Gemini Titanium Cyber Model for Vetted Partners",
+    "date": "2026-12-17",
+    "summary": "Titanium finds vulnerabilities, available via Fairwind Beacon; full-duplex Gemini Live Duplex 1 launched.",
+    "point": "Used by Chrome team for 140 zero-days; schools get AI-off Search after $1B FTC settlement.",
+    "link": "https://www.ryanhan.ai/news/2026-12-17"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "AI News Dec 17: Ex-Staff Allege Safety Loosened at OpenAI & Anthropic",
+    "date": "2026-12-17",
+    "summary": "Sworn statements in AG suit claim labs loosened safety pre-launch; Google requires MCP for Workspace agents.",
+    "point": "Gemini Live Duplex 1 full-duplex; OpenAI raise stalls; Anthropic Rust SDK beta.",
+    "link": "https://aiweekly.co/ai-news-today/edition/2026-12-17"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Four States Sue OpenAI, Anthropic, Google to Pause High-Risk Frontier AI",
+    "date": "2026-12-17",
+    "summary": "AGs from RI, NM, KY, NH seek court halt on riskiest development, citing ultrahazardous activity and CEO warnings.",
+    "point": "Includes sworn statements from former researchers; asks for safety monitors and disclosure.",
+    "link": "https://www.latintimes.com/four-states-sue-ai-firms-halt-frontier-models-602919"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Everything in AI Today Dec 17: Titanium, Muse, Anthropic Jobs Analysis",
+    "date": "2026-12-17",
+    "summary": "Google Titanium cyber model; Meta Muse media models; Anthropic finds no clear unemployment effect but productivity +20%.",
+    "point": "OpenAI website blocking of agents fell by half; schools can disable AI in Search.",
+    "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Google Releases Gemini Titanium to Compete with GPT Astra and Claude Mythos",
+    "date": "2026-12-17",
+    "summary": "Specialized cyber model identified 140 Chromium vulns; strong on SEC-bench Pro vs competitors.",
+    "point": "Designed for vulnerability discovery, patching, malware analysis, AI red teaming.",
+    "link": "https://www.business-standard.com/technology/tech-news/google-releases-gemini-titanium-model-to-take-on-gpt-astra-claude-mythos-126121700286_1.html"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
     "title": "Google's Official Guide: Optimizing for Generative AI Features on Search (Dec 2026)",
     "date": "2026-12-16",
     "summary": "Google states that optimizing for AI Overviews and AI Mode is still SEO; foundational best practices and unique non-commodity content matter most.",
