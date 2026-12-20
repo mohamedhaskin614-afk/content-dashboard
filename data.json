@@ -1,5 +1,59 @@
 [
   {
+    "cat": "weekly",
+    "tag": "周报 · 总览",
+    "title": "本周内容收集周报（2026-12-14 ~ 2026-12-20）",
+    "date": "2026-12-20",
+    "summary": "过去7天GEO以December 2026核心更新完成为主线（16天滚动，聚焦复杂查询与个性化），AI Overviews覆盖超80%且点击可追踪；自媒体聚焦X变现漏斗与Original Content Rewards；心理健康继续以可落地反刍打断技巧为主；副业受工作安全感驱动，在职咨询指南密集；AI出现Claude Conjectures $100M生物学猜想目录与多州安全诉讼。",
+    "point": "五大类别均强化可执行路径：GEO继续以SEO基础+官方指南落地；自媒体完善漏斗与奖励机制；心理优先微步骤行动；副业边上班边积累咨询收入；AI关注科学应用与监管风险并行。",
+    "link": ""
+  },
+  {
+    "cat": "weekly",
+    "tag": "周报 · GEO",
+    "title": "GEO周洞察：December 2026核心更新完成，AI Overviews成默认，官方重申GEO=SEO",
+    "date": "2026-12-20",
+    "summary": "Google December 2026 broad core update于12月18日完成滚动（自12月2日起约16天），聚焦复杂查询理解与个性化结果。AI Overviews覆盖率超80%（商业查询近88%），Search Console现可追踪AI Overviews/AI Mode点击与CTR。多份官方与指南明确GEO/AEO无需特殊文件，核心仍是SEO基础+独特经验+问题式内容。",
+    "point": "核心更新结束后等待至少一周再分析Search Console；优先发布可被AI引用的事实准确、结构化内容；关注Favorites与社交信号。",
+    "link": "https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/"
+  },
+  {
+    "cat": "weekly",
+    "tag": "周报 · 自媒体",
+    "title": "自媒体周洞察：X变现漏斗成熟，Original Content Rewards成核心路径",
+    "date": "2026-12-20",
+    "summary": "密集出现X完整增长与变现漏斗（Warm-Up→Trust→Authority→Traffic→Monetize）、12种实用变现方式、faceless页面案例（如26k粉11月$13k副业）。Original Content Rewards替代传统Revenue Sharing，强调原创长文、互动与社区。",
+    "point": "80%价值/20%推广；先建立信任再变现；长文+回复+社区互动是高杠杆路径，可多平台复用内容。",
+    "link": ""
+  },
+  {
+    "cat": "weekly",
+    "tag": "周报 · 心理健康",
+    "title": "心理健康周洞察：停止过度思考的实用技巧持续高互动",
+    "date": "2026-12-20",
+    "summary": "高互动内容继续集中在反刍与过度思考的打断方法，包括10种有效技巧、微步骤（三呼吸+感官着陆）、区分生产性担忧与循环内耗。强调行动导向而非纯认知。",
+    "point": "优先微实践：抓住念头→短暂中断→感官回归现实；建立边界与具体行动比反复分析更有效。",
+    "link": ""
+  },
+  {
+    "cat": "weekly",
+    "tag": "周报 · 副业",
+    "title": "副业/第二曲线周洞察：在职咨询指南密集，工作安全感驱动副业升温",
+    "date": "2026-12-20",
+    "summary": "大量Forbes与实战指南聚焦如何在全职工作期间启动咨询副业，利用现有技能创造灵活收入，无需先辞职。真实案例与就业安全感担忧（多达64%感到压力）成为主要叙事。",
+    "point": "用主业专长启动微咨询，先积累案例与收入再考虑转型；关注真实时薪与可复用路径（简历、职业教练、产品咨询等）。",
+    "link": ""
+  },
+  {
+    "cat": "weekly",
+    "tag": "周报 · AI动态",
+    "title": "AI周洞察：Claude Conjectures $100M生物学目录、Gemini Titanium与安全诉讼并行",
+    "date": "2026-12-20",
+    "summary": "Anthropic发布Claude Conjectures：Claude智能体从230万生物学线索中筛选出270个猜想，提供最高$100M资助供外部实验室验证（目前4个有初步实验室支持）。Google推出Gemini Titanium；多州起诉OpenAI、Anthropic、Google要求暂停高风险前沿模型；Claude for Outlook等产品更新。",
+    "point": "AI科学发现加速同时监管与安全讨论升温；关注多模型协同、开源/闭源动态及实际应用落地。",
+    "link": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/"
+  },
+  {
     "cat": "geo",
     "tag": "出海营销 / GEO",
     "title": "Google’s December 2026 Core Update Finishes Rolling Out After 16 Days",
