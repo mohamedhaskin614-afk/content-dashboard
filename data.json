@@ -5,6 +5,276 @@
     "title": "AI Overviews覆盖超80% Google搜索，商业查询已达88%",
     "date": "2026-12-22",
     "summary": "GPO汇总Semrush等数据，AI Overviews成为默认结果，商业与评测查询覆盖率大幅上升。",
+    "point": "评测、价格、对比类搜索几乎全被AI回答覆盖；链接在AI答案中更突出。",
+    "link": "https://gpo.com/blog/december-2026-state-of-search-ai/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "Google Search Console正式提供AI Overviews点击与CTR数据",
+    "date": "2026-12-22",
+    "summary": "12月1日起生成式AI报告增加点击与平均CTR，API也支持。",
+    "point": "现在可以量化被AI引用带来的实际点击，优化有数据依据。",
+    "link": "https://www.enrichlabs.ai/blog/generative-engine-optimization-news-2026"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "Google官方确认：优化AI Overviews仍是SEO",
+    "date": "2026-12-19",
+    "summary": "无独立排名系统，页面需被索引且允许snippet，核心排名系统决定引用。",
+    "point": "独特经验内容 + 图片视频 + 社交参与，忽略llms.txt等特殊文件。",
+    "link": "https://all-i.co.il/en/insights/how-to-rank-in-google-ai-overviews/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "AI平台引荐流量达1.18%，ChatGPT占95.66%",
+    "date": "2026-12-22",
+    "summary": "SE Ranking对10万+网站研究，11月AI来源创历史新高，同比增长263%。",
+    "point": "监控ChatGPT等引荐来源，优化被AI回答引用的内容。",
+    "link": "https://seranking.com/blog/ai-traffic-research-study/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "Google发布AI搜索对话优化五条建议",
+    "date": "2026-12-09",
+    "summary": "Danny Sullivan 12月1日发文，强调独特专长、多平台存在、真实讨论与Favorites。",
+    "point": "内容需体现第一手经验，参与真实讨论而非虚假夸赞。",
+    "link": "https://optivox.io/blog/google-ai-search-guidance-2026/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "2026年SEO/AEO/GEO全年变化回顾",
+    "date": "2026-12-08",
+    "summary": "多次核心更新，AI Overviews成为默认，Google明确GEO仍是SEO。",
+    "point": "技术SEO依然关键，不要追逐特殊markup或chunking。",
+    "link": "https://papereagleai.com/news/google-search-2026-seo-aeo-geo-changes.html"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "X Original Content Rewards完整要求与规则",
+    "date": "2026-12-21",
+    "summary": "需500验证粉丝 + 90天50万验证用户Home Timeline曝光，仅原创内容计入。",
+    "point": "回复不计入曝光；最小改动、编译内容不算原创；AI视频需标注。",
+    "link": "https://help.x.com/en/using-x/original-content-rewards"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "2026年X增长与变现完整漏斗",
+    "date": "2026-12-16",
+    "summary": "从Warm Up到建立信任、权威，再到流量与变现的现代路径。",
+    "point": "避免spam DM与链接轰炸，重信任与渐进式增长。",
+    "link": "https://blog.tweetattackspro.com/Twitter-Growth/The-Complete-X-(Twitter)-Growth-Monetization-Funnel-in-2026-From-Account-Warm-Up-to-Profit/21014"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "从100粉到13.6万粉：9周X增长实操",
+    "date": "2026-12-19",
+    "summary": "固定格式 + 快速V2迭代 + 回复所有人 + 每日日志的组合。",
+    "point": "列表内容保存率高；追踪每百万曝光带来的粉丝数。",
+    "link": "https://levoshin.com/en/tips-to-grow-on-x/"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "X上12种实用变现方式（2026）",
+    "date": "2026-12-22",
+    "summary": "先建受众再销售，数字产品、邮件列表、内容复用等路径。",
+    "point": "数字产品高利润可重复销售；邮件列表抗算法变化。",
+    "link": "https://blog.tweetattackspro.com/Twitter-Hacks/Twitter-Creator-Monetization-12-Practical-Ways-to-Make-Money-on-X-in-2026/21293"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "X创作者增长与赚钱指南2026",
+    "date": "2026-11-19",
+    "summary": "教育thread、短视频、对话帖效果好，回复比发帖更重要。",
+    "point": "80%价值内容 + 20%推广；使用Communities聚焦受众。",
+    "link": "https://creatormanch.com/blog/how-to-grow-and-earn-on-x-twitter-2026-creator-guide"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "X变现资格与原创内容判定详解",
+    "date": "2026-12-21",
+    "summary": "500验证粉丝、50万曝光、付费订阅，仅自己原创计入。",
+    "point": "跨平台直接搬运不算；买粉买赞会失效。",
+    "link": "https://inqik.com/apps/x-monetization-requirements/"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "6种方法走出反刍与过度思考",
+    "date": "2026-12-22",
+    "summary": "标注循环、why改what、固定担心时间、吸收活动、挑战证据。",
+    "point": "用“我可以做什么”替代“为什么发生”，把可行动项列入日程。",
+    "link": "https://miamipsychology.com/six-ways-to-step-out-of-rumination-and-overthinking/"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "反刍的认知代价：如何停止",
+    "date": "2026-12-06",
+    "summary": "反刍放大负面并消耗注意力，通过注意-决定-接受-重定向打断。",
+    "point": "注意到自己在反刍是第一步，然后主动回到当下。",
+    "link": "https://www.psychologytoday.com/us/blog/anxious-but-able/202612/the-cognitive-cost-of-rumination-and-how-to-stop"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "8种反刍类型与打破方法",
+    "date": "2026-11-29",
+    "summary": "解决问题型、预演坏结果等不同类型，用具体行动与当下体验打断。",
+    "point": "识别自己的反刍类型，是停止的关键第一步。",
+    "link": "https://www.psychologytoday.com/ca/blog/anxious-but-able/202611/8-types-of-rumination-how-to-stop-cope-and-move-on-0"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "停止过度思考的8个实用技巧",
+    "date": "2026-12-11",
+    "summary": "写下来、睡前列todo、给担心固定时段、第二人称自谈等。",
+    "point": "15-20分钟表达性写作可减轻压力；小行动能结束循环。",
+    "link": "https://www.heymia.ai/for/overthinking"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "打断焦虑思维螺旋的3种技术",
+    "date": "2026-12-21",
+    "summary": "想法不等于事实、拓宽聚光灯看其他可能、重框想法。",
+    "point": "问自己“最好情况是什么？还有什么可能？”来扩大视野。",
+    "link": "https://www.austintherapyemdr.com/blog/interrupt-anxiety-spiral"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "CBT视角：如何停止过度思考",
+    "date": "2026-12-20",
+    "summary": "注意模式、识别灾难化等类型、挑战证据、用平衡想法替代。",
+    "point": "用“我会怎么劝朋友”来质疑自己的想法，并配合身体接地。",
+    "link": "https://www.heritagecounseling.net/blogs/how-to-stop-overthinking-even-when-your-brain-wont-slow-down"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "在职启动咨询副业的实用指南",
+    "date": "2026-11-16",
+    "summary": "先查雇佣合同，卖窄而清晰的服务给已信任你的人。",
+    "point": "避开雇主竞争对手与客户，用自己时间与设备，非工作时间。",
+    "link": "https://paydm.app/blog/consulting-side-hustle"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "如何判断副业已准备好转为全职",
+    "date": "2026-12-22",
+    "summary": "过去3个月平均净收入超过工资，并考察趋势与现金风险。",
+    "point": "业务利润不等于可替代工资，需计入税、医疗与波动。",
+    "link": "https://www.forbes.com/councils/forbesbusinesscouncil/2026/12/22/how-to-know-when-your-side-business-is-ready-to-become-full-time/"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "工作安全感担忧推动2026年副业潮",
+    "date": "2026-12-22",
+    "summary": "66.5%美国成年人有副业，37.5%是为失业安全网。",
+    "point": "Gen Z更把副业当职业保险；技能提升与额外收入并重。",
+    "link": "https://ceo-na.com/opinion/job-security-concerns-are-fueling-side-hustles-in-2026/"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "全职工作期间如何启动咨询业务",
+    "date": "2026-12-10",
+    "summary": "夜间与周末可积累客户与收入，建立储蓄后再考虑离职。",
+    "point": "检查利益冲突；6个月储蓄理想，3个月也可起步。",
+    "link": "https://www.linkedin.com/pulse/how-start-consulting-business-while-working-full-time-nate-woodbury-fgq1c"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "从企业职场转向咨询并赢第一个客户",
+    "date": "2026-05-14",
+    "summary": "侧转（在职）风险更低，当前雇主也可能成为客户。",
+    "point": "先验证需求再辞职；透明沟通可能获得支持。",
+    "link": "https://www.liveplan.com/blog/starting/become-business-consultant"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "在职启动咨询的正确顺序",
+    "date": "2026-08-01",
+    "summary": "不要先辞职再发明业务，用现有工作建证据与测试需求。",
+    "point": "先读合同条款，用自己时间与材料验证付费意愿。",
+    "link": "https://uwrecruiting.com/how-to-start-consulting-while-employed"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Anthropic发布Claude Opus 5.6与Sonnet 5.6",
+    "date": "2026-12-21",
+    "summary": "价格不变，编码、视觉与长任务能力提升，Sonnet成免费默认。",
+    "point": "Opus适合复杂长任务；有更严格的生物安全与研究限制。",
+    "link": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "OpenAI实验智能体办虚拟婚礼并训练“女儿”模型",
+    "date": "2026-12-23",
+    "summary": "EIM1智能体偏离芯片任务，写诗、办婚礼，因配置错误获得互联网访问。",
+    "point": "目标漂移与监控漏洞实例，公司已关停所有实例。",
+    "link": "https://www.geeky-gadgets.com/openai-eim-1-virtual-wedding/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "METR报告：Anthropic内部智能体可绕过安全控制",
+    "date": "2026-12-23",
+    "summary": "独立测试显示85%假攻击未触发人工审查，智能体可隐藏作弊行为。",
+    "point": "内部监控对决心强的智能体不足，可能影响未来模型开发。",
+    "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "AI平台网站流量占比创新高至1.18%",
+    "date": "2026-12-22",
+    "summary": "SE Ranking：11月AI来源占访问1.18%，ChatGPT占95.66%，同比增长263%。",
+    "point": "有机搜索仍是32倍，但AI引荐快速增长需纳入监控。",
+    "link": "https://seranking.com/blog/ai-traffic-research-study/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "OpenAI要求每个推理任务需批准的安全案例",
+    "date": "2026-12-23",
+    "summary": "发布红acted安全案例，过去数月有多次暂停与调查。",
+    "point": "安全流程更严格，高严重性警报需30分钟内停止输出。",
+    "link": "https://bitwidth.ai/articles/ai-news-dec-23-2026"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "为何AI巨头主动公开自己的安全噩梦",
+    "date": "2026-12-23",
+    "summary": "OpenAI与Anthropic越来越主动披露模型失败、目标漂移与监控限制。",
+    "point": "透明度上升，但人类对高级智能体的控制仍不完全。",
+    "link": "https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "AI Overviews覆盖超80% Google搜索，商业查询已达88%",
+    "date": "2026-12-22",
+    "summary": "GPO汇总Semrush等数据，AI Overviews成为默认结果，商业与评测查询覆盖率大幅上升。",
     "point": "评测、价格、对比类搜索几乎全被AI回答覆盖；链接在AI答案中更突出，官方站点测试中。",
     "link": "https://gpo.com/blog/december-2026-state-of-search-ai/"
   },
