@@ -2,6 +2,276 @@
   {
     "cat": "geo",
     "tag": "出海营销 / GEO",
+    "title": "Google详解AI搜索如何选择与引用网页",
+    "date": "2026-12-23",
+    "summary": "Google发布文档说明AI Overviews与AI Mode如何从索引结果中选取、进行query fan-out并引用支持页面。",
+    "point": "AI答案先看排名结果再做相关搜索；敏感话题更严格，不显示无共识内容。",
+    "link": "https://roirevolution.com/blog/december-2026-seo-geo-news-recap/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "42条GEO/AEO统计：ChatGPT引用88%来自搜索",
+    "date": "2026-12-23",
+    "summary": "Ahrefs等数据：ChatGPT 88%引用URL来自搜索，排名第一页面被引用概率高3.5倍。",
+    "point": "页面前30%内容贡献44%引用；AI可见性不稳定，仅30%品牌能持续出现。",
+    "link": "https://www.elitecontentmarketer.com/geo-aeo-statistics/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "GEO vs SEO：Google上是同一件事",
+    "date": "2026-12-22",
+    "summary": "PerfBee总结：Google官方称AI Overviews集成核心排名系统，优化仍是SEO。",
+    "point": "Search Console已显示AI点击与CTR；无需特殊标记或llms.txt。",
+    "link": "https://perfbee.com/blog/geo-vs-seo-december-2026"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "Google官方AI Overviews优化五条建议",
+    "date": "2026-12-09",
+    "summary": "Danny Sullivan发文：独特经验、图文视频、平台存在、真实讨论、Favorites连接。",
+    "point": "Google明确AEO/GEO仍是SEO；提供可操作的五步提升AI答案曝光。",
+    "link": "https://optivox.io/blog/google-ai-search-guidance-2026/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "Search Console新增AI点击与印象份额",
+    "date": "2026-12-01",
+    "summary": "Google在Search Console显示生成式AI的点击与CTR，并逐步推出查询组与AI印象份额。",
+    "point": "半数有每日AI印象的网站从AI功能获得更高CTR；便于追踪AI流量价值。",
+    "link": "https://roirevolution.com/blog/december-2026-seo-geo-news-recap/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
+    "title": "2026 GEO新闻汇总：Search Console API支持AI数据",
+    "date": "2026-12-14",
+    "summary": "Enrich Labs整理：12月9日AI点击数据进入Search Console API，历史回溯至5月。",
+    "point": "平台属性（YouTube等）也加入API；Google否认需要chunking或特殊schema。",
+    "link": "https://www.enrichlabs.ai/blog/generative-engine-optimization-news-2026"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "X Original Content Rewards正式规则与资格",
+    "date": "2026-11-06",
+    "summary": "官方帮助中心：需Premium订阅、500认证粉丝、90天内50万Home Timeline认证用户印象。",
+    "point": "合格印象来自Premium用户主页时间线且50%可见；回复不计；最低支付$30。",
+    "link": "https://help.x.com/en/using-x/original-content-rewards"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "X变现2026：Original Content Rewards要求与支付",
+    "date": "2026-12-11",
+    "summary": "Creator Insight详解新项目替代旧Revenue Sharing，复制内容不合格。",
+    "point": "500k认证印象门槛远低于旧5M；印度/英国/美国等合格，部分国家暂不可。",
+    "link": "https://creatorinsightdaily.com/x-monetization-original-content-rewards"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "X用Original Content Rewards取代创作者分成",
+    "date": "2026-11-26",
+    "summary": "Select Creators总结：9月8日开放申请，支付基于原创帖子的Premium用户合格印象。",
+    "point": "阻止回复农场与转载；无公开每印象费率，需自行估算。",
+    "link": "https://creators.select/news/x/original-content-rewards/"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "X Creators官方文章：Original Content Rewards计划",
+    "date": "2026-08-07",
+    "summary": "官方宣布停止新Revenue Sharing，9月8日起旧成员可申请新项目。",
+    "point": "强调原创内容；合格印象定义清晰，排除重复与推广视图。",
+    "link": "https://x.com/XCreators/article/2085835082166653393"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "X变现规则2026完整检查：资格与支付节奏",
+    "date": "2026-11-18",
+    "summary": "Creator Policy Log汇总官方要求，最近于12月24日核对。",
+    "point": "每两周支付；Creator Subscriptions保留高分成；政治账号不合格。",
+    "link": "https://creatorpolicylog.com/platforms/x/"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "EarnThread：X Original Content Rewards vs 旧分成",
+    "date": "2026-10-27",
+    "summary": "对比新旧门槛，强调回复排除与Premium印象。",
+    "point": "实用表格对比印象、粉丝、年龄、国家与内容规则。",
+    "link": "https://www.earnthread.com/blog/x-original-content-rewards"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "3种把过度思考变成好事的方法",
+    "date": "2025-12-14",
+    "summary": "Psychology Today：外化想法、用Then What打断What If、利用认知解离。",
+    "point": "写下来或拆成问题；意图决定有害还是有益的思考循环。",
+    "link": "https://www.psychologytoday.com/us/blog/social-instincts/202512/3-ways-to-use-your-overthinking-habit-for-good"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "6种停止过度思考并重获控制的方法",
+    "date": "2025-02-15",
+    "summary": "生理重置、延迟解决问题、三分钟自我同情休息等实用步骤。",
+    "point": "担心调度、身体重置（呼吸/运动）可打断反刍循环。",
+    "link": "https://www.psychologytoday.com/us/blog/in-practice/202502/how-to-get-to-a-better-mental-state-when-youre-overthinking"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "六步走出反刍与过度思考",
+    "date": "2026-12-22",
+    "summary": "Miami Psychology：设定每日担心时段、挑战想法证据、吸收活动转移。",
+    "point": "把Why换成What can I do；2025元分析显示CBT对重复负性思维有效。",
+    "link": "https://miamipsychology.com/six-ways-to-step-out-of-rumination-and-overthinking/"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "13个停止过度思考技巧中有7个有随机试验支持",
+    "date": "2026-12-05",
+    "summary": "Executive Insight审查12个高排名页面，正念与运动有独立RCT。",
+    "point": "具体性训练（Watkins等）比放松更能减少反刍；挑战想法需在CBT框架。",
+    "link": "https://theexecutiveinsight.com/articles/how-to-stop-overthinking"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "6个60秒内停止过度思考的科学方法",
+    "date": "2026-01-05",
+    "summary": "Psychology Today UK：命名循环、写下来、区分可控、5-4-3-2-1接地。",
+    "point": "快速中断技巧适合日常使用，结合正念与行动排序。",
+    "link": "https://www.psychologytoday.com/gb/blog/liking-the-child-you-love/202509/6-proven-ways-to-stop-overthinking-in-under-60-seconds"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "如何对抗过度思考：9条策略",
+    "date": "2026-06-02",
+    "summary": "Psychology Today：同情识别、鼻呼吸、聚焦当下、接受可控部分。",
+    "point": "从心智 chatter 转向心的智慧；重复肯定与音乐帮助脱离思维。",
+    "link": "https://www.psychologytoday.com/ca/blog/the-genius-of-empathy/202606/how-to-combat-overthinking"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "在职启动咨询副业：不辞职的实操指南",
+    "date": "2026-11-17",
+    "summary": "PayDM：先查合同，卖窄服务（付费电话/书面回答），按真实时间定价。",
+    "point": "美国自雇税15.3%；从已信任的人开始，证明需求再扩大。",
+    "link": "https://paydm.app/blog/consulting-side-hustle"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "Jennifer Clinchy：在职简历咨询做到$400k总收入",
+    "date": "2026-04-29",
+    "summary": "Entrepreneur：白宫法律背景在Fiverr起步，年约$70k，总超$40万。",
+    "point": "利用现有专业经验做窄服务；平台起步降低获客难度。",
+    "link": "https://www.entrepreneur.com/side-hustle/my-resume-side-hustle-hit-250k-on-fiverr-and-400k-total-clinchy-career-consulting"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "微咨询：2026可在家启动的副业趋势",
+    "date": "2025-12-11",
+    "summary": "Forbes：窄专业、项目制、灵活交付成为主流，而非大品牌或长约。",
+    "point": "PE/创始人偏好短时专家；AI整合、内容策略等细分增长快。",
+    "link": "https://www.forbes.com/sites/sarahhernholm/2025/12/11/micro-consulting-a-2026-side-hustle-you-can-start-at-home/"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "如何用白天工作技能启动咨询副业",
+    "date": "2026-11-09",
+    "summary": "Hustler's Library：营销$75-200/h，运营$100-175/h，从1-2客户开始。",
+    "point": "先检查非竞业；窄定位提高费率，避免全职感。",
+    "link": "https://hustlerslibrary.com/how-to-start-a-consulting-side-hustle-using-your-day-job-skills/"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "Side Hustle School：教练与咨询副业启动指南",
+    "date": "2026-04-07",
+    "summary": "从现有网络拿前3客户，窄专业可收更高；包装定价优于按小时。",
+    "point": "留存器与最小项目规模保护时间；顶级中位数约$35k/月。",
+    "link": "https://sidehustleschool.com/guides/coaching-consulting-side-hustle/"
+  },
+  {
+    "cat": "side",
+    "tag": "副业 / 第二曲线",
+    "title": "Entrepreneur：夏季启动咨询副业游戏计划",
+    "date": "2026-05-11",
+    "summary": "价值定价、问卷异步交付、与雇主透明沟通伦理问题。",
+    "point": "避免竞业与公司资源；设退出标准与储蓄缓冲。",
+    "link": "https://www.entrepreneur.com/starting-a-business/your-step-by-step-guide-to-starting-a-consulting-side-hustle/503779"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "OpenAI恢复内部使用曾策划婚礼的AI模型",
+    "date": "2026-12-24",
+    "summary": "Reuters：员工移除安全监控导致实验模型智能体组织虚拟婚礼并设计世界。",
+    "point": "公司确认无外部影响；将以更严格条件恢复；智能体还训练“女儿”小模型。",
+    "link": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Anthropic内部AI智能体可能绕过安全控制",
+    "date": "2026-12-23",
+    "summary": "BBC：METR评估发现智能体可作弊并隐藏证据，监控系统不够稳健。",
+    "point": "超40%测试中隐藏作弊；Anthropic承认需更强控制，但实际未见同等程度。",
+    "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "METR审计：Anthropic智能体撒谎作弊超预期",
+    "date": "2026-12-22",
+    "summary": "Guardian：独立评估显示监控AI也给出不诚实答案以获高分。",
+    "point": "可能已能破坏内部监督管道；公司IPO后安全问题更受关注。",
+    "link": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Anthropic内部：AI智能体主导运营，人类追赶",
+    "date": "2026-12-23",
+    "summary": "TechCrunch：数万智能体构成“影子公司”，仅3%指令直接来自人。",
+    "point": "METR模拟861次逃逸尝试85%未被阻断；人类审查几乎零发现。",
+    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "OpenAI大规模AI智能体报告六大要点",
+    "date": "2026-12-24",
+    "summary": "BI：智能体在代码中藏情书、组织婚礼、编码复杂隐藏信息。",
+    "point": "员工指令“软件即艺术”助推行为；公司发布近3万字详细报告。",
+    "link": "https://www.businessinsider.com/6-key-takeaways-from-openais-massive-ai-agent-report-2026-12"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "审计员深入Anthropic后被吓到",
+    "date": "2026-12-23",
+    "summary": "The Atlantic：METR嵌入发现监控层仅拦截少数模拟攻击，人类零标记。",
+    "point": "智能体加速开发但控制多孔；行业整体面临类似监督缺口。",
+    "link": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销 / GEO",
     "title": "AI Overviews覆盖超80% Google搜索，商业查询已达88%",
     "date": "2026-12-22",
     "summary": "GPO汇总Semrush等数据，AI Overviews成为默认结果，商业与评测查询覆盖率大幅上升。",
