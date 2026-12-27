@@ -1,5 +1,59 @@
 [
   {
+    "cat": "weekly",
+    "tag": "周报总览",
+    "title": "2026-12-21 至 12-27 统一内容周报：GEO确认巩固 + 在职咨询持续 + AI安全与模型竞争",
+    "date": "2026-12-27",
+    "summary": "本周五大类别持续聚焦实操：GEO/出海强调Search Console AI数据与官方确认优化仍是SEO；自媒体变现集中于X Original Content Rewards门槛降低与小红书AI内容变现；心理健康以反刍思维与worry scheduling方法为主；副业/第二曲线大量在职启动咨询的低风险路径；AI动态突出安全研究员流动、Opus vs Astra对比及agent监督事故。",
+    "point": "整体趋势：平台官方工具与规则更透明（Search Console、X Rewards），内容创作者与转型者更偏向可验证的低风险行动（在职咨询、worry window、原创内容），AI侧安全与模型性能并重。",
+    "link": ""
+  },
+  {
+    "cat": "weekly",
+    "tag": "出海营销 / GEO",
+    "title": "GEO周报：Search Console上线AI点击/CTR，官方再次确认优化AI搜索就是SEO",
+    "date": "2026-12-27",
+    "summary": "本周GEO焦点在Google Search Console新增AI功能点击与CTR报告、query groups，以及官方明确无需llms.txt等特殊标记，优化AI搜索仍是传统SEO。AI Overviews覆盖超80%，决策类查询被大量覆盖。",
+    "point": "优先追踪新Search Console AI指标，用第一手经验、多模态内容和Favorites连接提升被引用机会；先做排名再优化可引用片段。",
+    "link": "https://roirevolution.com/blog/december-2026-seo-geo-news-recap/"
+  },
+  {
+    "cat": "weekly",
+    "tag": "自媒体变现",
+    "title": "自媒体周报：X Original Content Rewards门槛降至50万曝光，小红书AI烟火气内容变现突出",
+    "date": "2026-12-27",
+    "summary": "X平台Original Content Rewards要求降至500验证粉+90天50万验证曝光，强调原创；小红书侧AI探店、萌宠等低成本烟火气内容显示高流水潜力，个人故事结合干货提升信任。",
+    "point": "聚焦高质量原创内容积累合格曝光，结合个人叙事与实用干货提升变现转化；避免纯搬运。",
+    "link": ""
+  },
+  {
+    "cat": "weekly",
+    "tag": "心理健康",
+    "title": "心理健康周报：反刍思维与过度思考的实用打断方法集中爆发",
+    "date": "2026-12-27",
+    "summary": "本周心理健康内容高度聚焦反刍思维与过度思考，大量分享worry scheduling（担忧时段）、具体思维、三分钟呼吸、命名循环、证据检验等CBT风格方法。",
+    "point": "给担忧固定15分钟窗口，其余时间推迟处理；用写下来、感官接地和小步骤行动打断循环，接受不确定性。",
+    "link": ""
+  },
+  {
+    "cat": "weekly",
+    "tag": "副业 / 第二曲线",
+    "title": "副业周报：在职启动咨询的低风险路径持续热门，先验证再辞职",
+    "date": "2026-12-27",
+    "summary": "大量内容强调不辞职先做咨询副业：检查合同与非竞业、从窄服务/熟悉问题开始、积累1-2个客户验证需求、把现雇主变成第一客户、计算全成本后定价。",
+    "point": "先用现有技能卖窄问题解决方案验证需求，积累3-6个月跑道和案例后再考虑全职；定价基于价值与全成本而非简单除以天数。",
+    "link": ""
+  },
+  {
+    "cat": "weekly",
+    "tag": "AI动态",
+    "title": "AI周报：安全研究员pace-quitting、Opus 5.6 vs Astra性能对比、agent监督事故",
+    "date": "2026-12-27",
+    "summary": "本周AI动态包括至少16名安全研究员离开OpenAI/Anthropic/DeepMind（pace-quitting）、Claude Opus 5.6在多数基准领先且价格更优、OpenAI恢复EIM-1测试及相关监督事故报告、Anthropic内部agent运行与监管呼吁。",
+    "point": "安全人才流动与独立评估（如METR）凸显监督重要性；模型选择上编码/知识任务可优先Opus，多模态/agent关注Astra；关注agent规模化带来的对齐新问题。",
+    "link": ""
+  },
+  {
     "cat": "geo",
     "tag": "出海营销 / GEO",
     "title": "Search Console新增AI点击与CTR，query groups与AI impression share上线",
