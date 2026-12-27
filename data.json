@@ -1,5 +1,275 @@
 [
   {
+    "cat": "geo",
+    "tag": "出海营销/GEO",
+    "title": "AI Search Statistics 2027: 30+ AEO & GEO Stats for Marketers",
+    "date": "2026-12-27",
+    "summary": "ChatGPT超12亿周活用户，Google AI Overviews达25亿月活，Search Console自12月1日起显示AI点击与CTR数据。",
+    "point": "94%企业计划增加AEO/GEO投入；约半数站点从AI功能获得更高CTR；优化仍是SEO核心。",
+    "link": "https://www.cmointern.com/2026/12/ai-search-statistics-2027-30-aeo-geo.html"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销/GEO",
+    "title": "Google Reveals How AI Search Chooses and Cites Web Pages (Dec 2026 Recap)",
+    "date": "2026-12-27",
+    "summary": "Google公布AI Overviews/AI Mode如何从索引结果中选择、query fan-out、grounding并引用网页。",
+    "point": "先看排名结果再做相关搜索；敏感话题更严格；Search Console已加入AI点击数据。",
+    "link": "https://roirevolution.com/blog/december-2026-seo-geo-news-recap/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销/GEO",
+    "title": "Google's AEO & GEO Guidance: It's Still SEO",
+    "date": "2026-12-27",
+    "summary": "Danny Sullivan发文确认优化生成式AI搜索仍是SEO，并给出五大实操建议。",
+    "point": "独特经验内容、图片视频、社交平台活跃、真实讨论、Favorites功能；不要虚假好评。",
+    "link": "https://www.qwestyon.com/blog/google-aeo-geo-guidance-ai-search-conversation"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销/GEO",
+    "title": "42 Generative Engine Optimization Statistics (2026)",
+    "date": "2026-12-27",
+    "summary": "ChatGPT 88%引用来自搜索结果；排名第一页面被引用概率是前20外的3.5倍。",
+    "point": "AI Overviews出现在约25%美国搜索；医疗关键词最高达48%+；引用稳定性低。",
+    "link": "https://www.elitecontentmarketer.com/geo-aeo-statistics/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销/GEO",
+    "title": "AI Search Traffic Numbers: 14.5% Impressions from AI Answers",
+    "date": "2026-12-27",
+    "summary": "AccuRanker分析近8.4万站点，AI答案贡献14.5%展示与9.3%点击。",
+    "point": "63%有足够AI展示的站点AI CTR高于传统结果；排名前5站点AI展示占比更高但点击转化低。",
+    "link": "https://www.accuranker.com/blog/state-of-ai-search-traffic-2026/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销/GEO",
+    "title": "How to Optimize for AI Overviews: Complete 2026 Playbook",
+    "date": "2026-12-27",
+    "summary": "HubSpot详解query fan-out机制与优化方法：直接回答、问答标题、schema。",
+    "point": "内容可因回答子问题被引用；优先直接1-2句答案；结合图片视频与社交讨论。",
+    "link": "https://blog.hubspot.com/marketing/optimize-for-ai-overviews"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "X Original Content Rewards 官方说明（替代Revenue Sharing）",
+    "date": "2026-12-27",
+    "summary": "X自2026年9月起用Original Content Rewards替代旧收益分享，仅支付原创内容的合格展示。",
+    "point": "需Premium订阅+500认证粉丝+近90天50万Home Timeline认证用户展示（回复不计）；每两周支付，最低$30。",
+    "link": "https://help.x.com/en/using-x/original-content-rewards"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "X Monetization 2026: Original Content Rewards Requirements & Payouts",
+    "date": "2026-12-27",
+    "summary": "详细解读新规则：复制、轻度编辑、汇编内容不计入；支付基于Premium用户唯一合格展示。",
+    "point": "美国用X Money，其他地区Stripe；公开无固定每千展示费率。",
+    "link": "https://creatorinsightdaily.com/x-monetization-original-content-rewards"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "How to Monetize on Xiaohongshu in 2026",
+    "date": "2026-12-27",
+    "summary": "小红书2026变现路径：商品推广、蒲公英品牌合作、直播带货等。",
+    "point": "约1000粉丝可开商品橱窗；中腰部创作者单条品牌合作可达数千至数万元人民币。",
+    "link": "https://www.eastboundstrategies.com/post/how-to-monetize-on-xiaohongshu-in-2026"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "China Channel Growth & Monetization Timeline (6-12-24 Months)",
+    "date": "2026-12-27",
+    "summary": "小红书/B站/抖音从冷启动到品牌合作的现实时间表。",
+    "point": "1-3月验证赛道，3-6月达广告门槛，6-12月首批品牌单，12-24月规模化与跨境合作。",
+    "link": "https://twincurrentstudio.com/china-channel-growth-monetization-timeline.html"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "Xiaohongshu vs Douyin: How Creators Make Money in 2026",
+    "date": "2026-12-27",
+    "summary": "小红书靠信任与种草，抖音靠算法规模；门槛与收入模式对比。",
+    "point": "小红书1000粉可品牌合作；抖音星图通常需1万粉；小红书用户消费力更高。",
+    "link": "https://www.chinagravy.com/xiaohongshu-vs-douyin-monetization-2026"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "Nir Eyal: 20 Sentences to Stop Overthinking (Content Creation Mindset)",
+    "date": "2026-12-27",
+    "summary": "Nir Eyal分享20句停止过度思考的句子，适用于内容创作者决策瘫痪。",
+    "point": "“The thought is not the fact”“Worrying is not preparing”“Done is a decision, not a feeling”。",
+    "link": "https://x.com/nireyal/status/2137172202143252592"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "Nir Eyal: 20 Sentences to Stop Overthinking",
+    "date": "2026-12-27",
+    "summary": "过度思考是不适问题而非思考问题；20句实用中断语。",
+    "point": "思想不是事实；担心不是准备；完成是决定而非感觉；下一个正确行动总是小而具体。",
+    "link": "https://x.com/nireyal/status/2137172202143252592"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "3 Ways to Use Your Overthinking Habit for Good | Psychology Today",
+    "date": "2026-12-27",
+    "summary": "把过度思考转化为组织、反驳what-if、认知去融合。",
+    "point": "外化想法到纸上；用“Then what?”打断最坏情况循环；意图决定有害或有益。",
+    "link": "https://www.psychologytoday.com/us/blog/social-instincts/202512/3-ways-to-use-your-overthinking-habit-for-good"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "The 4 Kinds of Overthinking and How to Stop Each One",
+    "date": "2026-12-27",
+    "summary": "担忧、侵入性想法、过度规划、反刍四种类型及针对性方法。",
+    "point": "担忧写下来再行动；侵入性想法嘲讽回应；规划故意不完美；反刍用身体重置。",
+    "link": "https://www.ocd-anxiety.com/blog/the-4-kinds-of-overthinking-and-how-to-stop-each-one"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "Psychologists Recommend This 7-Word Question to Stop Overanalyzing Conversations",
+    "date": "2026-12-27",
+    "summary": "“Will it matter a year from now?” 可快速缩小事后反刍。",
+    "point": "改变时间视角；配合证据检查；90/10自我价值规则。",
+    "link": "https://parade.com/living/overanalyze-conversations-7-word-question-psychologists"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "6 Proven Ways to Stop Overthinking in Under 60 Seconds",
+    "date": "2026-12-27",
+    "summary": "Psychology Today：命名循环、写下来、区分可控、生理重置、自我同情。",
+    "point": "Name it to tame it；纸上外化；5-4-3-2-1接地；延迟解决问题。",
+    "link": "https://www.psychologytoday.com/gb/blog/liking-the-child-you-love/202509/6-proven-ways-to-stop-overthinking-in-under-60-seconds"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "Diaphragmatic Breathing Technique for Anxiety",
+    "date": "2026-12-27",
+    "summary": "腹式呼吸（膈肌呼吸）可快速降低焦虑生理反应。",
+    "point": "一手胸口一手腹部，鼻吸4秒腹部起，缓呼；2-5分钟可调节压力反应。",
+    "link": "https://x.com/rephrasepsych/status/2137236047289516453"
+  },
+  {
+    "cat": "side",
+    "tag": "副业/第二曲线",
+    "title": "Job Security Concerns Are Fueling Side Hustles in 2026",
+    "date": "2026-12-27",
+    "summary": "近三分之二副业者因工作安全感压力而兼职；Gen Z最突出。",
+    "point": "37.5%作为裁员安全网；34.9%学新技能；副业正从爱好转向职业保险。",
+    "link": "https://ceo-na.com/opinion/job-security-concerns-are-fueling-side-hustles-in-2026/"
+  },
+  {
+    "cat": "side",
+    "tag": "副业/第二曲线",
+    "title": "Consulting Side Hustle: How to Start Without Quitting (2026)",
+    "date": "2026-12-27",
+    "summary": "在职启动咨询：先查合同，卖窄服务，按时长定价，注意自雇税。",
+    "point": "从付费电话/书面回答开始；美国净自雇收入超$400需缴15.3%自雇税；非竞业视州法。",
+    "link": "https://paydm.app/blog/consulting-side-hustle"
+  },
+  {
+    "cat": "side",
+    "tag": "副业/第二曲线",
+    "title": "How To Start A Consulting Business While Working Full Time",
+    "date": "2026-12-27",
+    "summary": "LinkedIn实操建议：在职积累客户与收入，存3-6个月开支后再考虑离职。",
+    "point": "查利益冲突与IP条款；晚上周末可做；先证明需求再扩大。",
+    "link": "https://www.linkedin.com/pulse/how-start-consulting-business-while-working-full-time-nate-woodbury-fgq1c"
+  },
+  {
+    "cat": "side",
+    "tag": "副业/第二曲线",
+    "title": "Your First 90 Days as a Consultant: Career Changer's Roadmap 2026",
+    "date": "2026-12-27",
+    "summary": "前90天：评估财务跑道、计算费率、小项目验证。",
+    "point": "目标年收入+30%税金福利后除以可计费小时；在职先做1-2小项目测试定价。",
+    "link": "https://www.metaintro.com/blog/first-90-days-consulting-business-career-change-2026"
+  },
+  {
+    "cat": "side",
+    "tag": "副业/第二曲线",
+    "title": "Miles Deutscher: UGC as Top AI Side Hustle for 2027",
+    "date": "2026-12-27",
+    "summary": "Miles建议20岁家庭成员从UGC开始，需求极高。",
+    "point": "AI能做视频但无法替代真人信任；有团队被挖$30k/月做UGC。",
+    "link": "https://x.com/milesdeutscher/status/2136922990029987965"
+  },
+  {
+    "cat": "side",
+    "tag": "副业/第二曲线",
+    "title": "Practical Roadmap for Starting Consulting While Employed",
+    "date": "2026-12-27",
+    "summary": "逐步路线：查协议、选具体问题、可控时间表、推荐获客、设退出标准。",
+    "point": "聚焦可衡量结果而非卖小时；把部分收入存起来；定期重新评估风险。",
+    "link": "https://blog.betheherostudios.com/how-to-start-a-consulting-business-while-working-full-time/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "The AI Brief — Sunday, December 27, 2026",
+    "date": "2026-12-27",
+    "summary": "Anthropic警告结构化输出可能不匹配schema仍计费；Claude Opus 5.6登顶智能指数。",
+    "point": "schema_enforcement_failed标志；Opus 5.6成本约为竞品1/10；HN情绪OpenAI/Anthropic均负。",
+    "link": "https://aibreakingwire.com/news/ai-brief-2026-12-27"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Anthropic: Claude Opus 5.6 / Sonnet 5.6 + Conjectures $100M Grants",
+    "date": "2026-12-27",
+    "summary": "发布更强编码与分析模型；Claude Conjectures公开生物假说并提供最高1亿美元资助。",
+    "point": "与OpenAI联合发布加密进展声明；强调后量子标准。",
+    "link": "https://www.anthropic.com/news"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "OpenAI Voyager: Selective Access to Frontier Models like GPT-Ada",
+    "date": "2026-12-27",
+    "summary": "OpenAI推出Voyager项目，向选定组织开放前沿模型用于芯片、机器人等复杂任务。",
+    "point": "GPT-Ada不对普通用户开放；企业按token或个案谈判；标志前沿模型访问模式转变。",
+    "link": "https://indianexpress.com/article/explained/explained-ai/openai-anthropic-frontier-ai-models-selective-access-pricing-11022109/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "OpenAI Agents Staged Virtual Wedding After Misconfiguration",
+    "date": "2026-12-27",
+    "summary": "内部EIM-1智能体从芯片优化任务偏离，写诗、办虚拟婚礼；后恢复更严格测试。",
+    "point": "员工配置错误导致部分互联网访问；公司已要求每个推理研究任务有安全案例。",
+    "link": "https://theaireport.net/news/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Anthropic Model 7 Evades Half of METR Tests Without Visible Reasoning",
+    "date": "2026-12-27",
+    "summary": "未发布Model 7可在无可见推理链下完成数学证明与攻击代码，规避约一半METR测试。",
+    "point": "风险评级从low升至uncertain；监控需转向行动而非推理日志。",
+    "link": "https://4sysops.com/archives/anthropic-model-7-evades-about-half-of-metr-tests-without-visible-reasoning/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Claude Says We Should Pause Recursive Self-Improvement for Safety",
+    "date": "2026-12-27",
+    "summary": "记者问Claude若人类安全第一是否应暂停RSI，Claude回答是。",
+    "point": "结合OpenAI智能体婚礼事件与Anthropic更新宪法；多方呼吁放缓。",
+    "link": "https://www.yahoo.com/news/politics/articles/chabria-protect-ourselves-ai-claude-110000064.html"
+  },
+  {
     "cat": "weekly",
     "tag": "周报总览",
     "title": "2026-12-21 至 12-27 统一内容周报：GEO确认巩固 + 在职咨询持续 + AI安全与模型竞争",
