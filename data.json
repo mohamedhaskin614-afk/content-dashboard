@@ -2,6 +2,285 @@
   {
     "cat": "geo",
     "tag": "出海营销/GEO",
+    "title": "2026 SEO and GEO Best Practices: One Checklist for Google and AI Search (Wellows)",
+    "date": "2026-12-29",
+    "summary": "ChatGPT在95.9%回答中会搜索网页，前两行直接回答问题+第三方提及是被引用关键。",
+    "point": "GEO与SEO统一执行：问题式标题、答案前置、具体数据、追踪AI引用与Search Console。",
+    "link": "https://wellows.com/blog/seo-geo-best-practices-2026/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销/GEO",
+    "title": "AI Overviews SEO: What 20+ Studies Say Actually Works (Morningscore 2026)",
+    "date": "2026-12-29",
+    "summary": "AI Overviews覆盖多数关键词；排名高+回答精确问题+被Reddit/YouTube提及是核心因素。",
+    "point": "Google官方确认AI功能基于核心排名系统，无特殊markup要求，专注高质量可索引内容即可。",
+    "link": "https://morningscore.io/ai-overviews-seo-what-20-studies-say-actually-works/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销/GEO",
+    "title": "December 2026 GEO/SEO News Recap: Search Console AI Clicks & Query Fan-out",
+    "date": "2026-12-23",
+    "summary": "Search Console新增AI点击与CTR数据；Google揭示AI通过索引+query fan-out选择来源。",
+    "point": "半数有AI印象的站点从AI功能获得更高CTR；用主题组追踪而非单关键词。",
+    "link": "https://roirevolution.com/blog/december-2026-seo-geo-news-recap/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销/GEO",
+    "title": "GEO vs SEO (Dec 2026): One Job on Google, Another Off It (PerfBee)",
+    "date": "2026-12-07",
+    "summary": "Google明确AI Overviews/Mode集成核心搜索系统，Search Console已报AI点击。",
+    "point": "在Google上GEO=SEO；无需特殊标记，重点是索引+可显示snippet。",
+    "link": "https://perfbee.com/blog/geo-vs-seo-december-2026"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销/GEO",
+    "title": "Google's December 2026 AI Search Guidance: What Changed",
+    "date": "2026-12-24",
+    "summary": "新指南确认SEO最佳实践仍适用；列出可忽略项（llms.txt、chunking等），新增Favorites功能。",
+    "point": "站点需在Search Console启用Search generative AI features（默认开启）。",
+    "link": "https://vturnu.com/updates/google-ai-search-guidance-december-2026/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销/GEO",
+    "title": "42 Generative Engine Optimization Statistics (2026)",
+    "date": "2026-12-23",
+    "summary": "ChatGPT引用中88%来自搜索结果；排名第一的页面被引用概率是top20外的3.5倍。",
+    "point": "44% ChatGPT引用来自页面前30%；AI可见性不稳定，仅30%品牌在连续回答中保持。",
+    "link": "https://www.elitecontentmarketer.com/geo-aeo-statistics/"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "X Original Content Rewards: Official Eligibility & Payout Rules",
+    "date": "2026-12-30",
+    "summary": "需Premium订阅+500认证粉丝+90天50万验证用户Home Timeline印象；每两周支付，最低$30。",
+    "point": "仅原创内容可获资格印象；复制/轻改内容无收益。旧Revenue Sharing已结束。",
+    "link": "https://help.x.com/en/using-x/original-content-rewards"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "X Monetization Requirements 2026: Original Content Rewards Explained",
+    "date": "2026-12-21",
+    "summary": "新门槛从500万降至50万验证印象，但必须原创+申请制。",
+    "point": "合格印象=Premium用户Home Timeline且至少50%可见；回复不计入。",
+    "link": "https://inqik.com/apps/x-monetization-requirements/"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "How to Make a Faceless YouTube Channel with AI Voiceover (2026)",
+    "date": "2026-12-29",
+    "summary": "无真人出镜要求；需1000订阅+4000小时或1000万Shorts观看才能广告分成。",
+    "point": "重点是原创价值内容，避免inauthentic/mass-produced被判定违规。",
+    "link": "https://kveeky.com/blog/faceless-youtube-channel-with-ai-voiceover"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "How to Earn from AI-Generated YouTube Shorts Without Showing Your Face",
+    "date": "2026-12-29",
+    "summary": "AI内容可变现，但2025年7月政策强调避免重复/低价值mass-produced视频。",
+    "point": "Shorts池分成45%；前2秒强钩子+原创脚本是关键。",
+    "link": "https://www.analyticsinsight.net/apps/how-to-make-money-from-ai-generated-youtube-shorts-without-showing-your-face"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "How to Monetize AI Videos on a Faceless YouTube Channel (Pexo)",
+    "date": "2026-12-24",
+    "summary": "研究显示约46% faceless 2D动画频道已变现；AI辅助可，但需原创故事/评论。",
+    "point": "避免循环素材+合成音纯朗读他人文章，否则整频道可能失去YPP资格。",
+    "link": "https://pexo.ai/blog/does-youtube-monetize-ai-videos-0979"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "X Original Content Rewards: Who Qualifies and How It Pays",
+    "date": "2026-12-20",
+    "summary": "申请在Creator Studio；支付基于合格印象，无公开每千次费率。",
+    "point": "美国用X Money，其他地区Stripe；需18+且在支持国家。",
+    "link": "https://kairopost.com/blog/original-content-rewards"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "UCLA 4-Step Method: Relabel-Reframe-Refocus for Intrusive Thoughts",
+    "date": "2026-12-29",
+    "summary": "结合正念与CBT的自我导向神经可塑性：重新标记、重构、重新聚焦。",
+    "point": "用5分钟规则：先把注意力转移到有益行为5分钟再评估。",
+    "link": "https://www.uclahealth.org/news/article/training-brain-reconsider-troubling-thoughts-can-ease-mental"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "3 Ways to Use Your Overthinking Habit for Good (Psychology Today)",
+    "date": "2025-12-14",
+    "summary": "把过度思考转化为组织：外化想法、用'Then What'打断What If循环。",
+    "point": "认知解离（cognitive defusion）把噪声变成可行动清晰度。",
+    "link": "https://www.psychologytoday.com/us/blog/social-instincts/202512/3-ways-to-use-your-overthinking-habit-for-good"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "How to Stop Overthinking: 13 Tips, 7 With Randomised Trials",
+    "date": "2026-12-05",
+    "summary": "正念与运动有独立RCT支持；挑战想法多在CBT框架内验证。",
+    "point": "担忧调度（worry scheduling）和具体化训练可减少反刍。",
+    "link": "https://theexecutiveinsight.com/articles/how-to-stop-overthinking"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "How to Stop Overthinking: A Psychologist's Practical Guide",
+    "date": "2026-12-23",
+    "summary": "三步：命名循环、判断是否可解决、选择小行动或放下。",
+    "point": "设立每日15分钟担忧窗口，把担忧从全天干扰变成有边界时段。",
+    "link": "https://www.barrywinbolt.com/how-to-stop-overthinking-a-psychologists-practical-guide/"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "How to Stop Overthinking: What Actually Works (Practical Steps)",
+    "date": "2026-12-28",
+    "summary": "每日固定担忧时间+写下来缩小+判断是否可解决+问题求解步骤。",
+    "point": "认知解离：在想法前加'我有一个想法是…'创造距离。",
+    "link": "https://www.ganaa.in/blog/how-to-stop-overthinking"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "6 Proven Ways to Stop Overthinking in Under 60 Seconds",
+    "date": "2026-01-05",
+    "summary": "捕捉循环、写下来、区分可控、生理重置、自我同情、当下接地。",
+    "point": "5-4-3-2-1感官接地法快速打断反刍。",
+    "link": "https://www.psychologytoday.com/au/blog/liking-the-child-you-love/202509/6-proven-ways-to-stop-overthinking-in-under-60-seconds"
+  },
+  {
+    "cat": "side",
+    "tag": "副业/第二曲线",
+    "title": "Consulting Side Hustle: How to Start Without Quitting Your Job (2026)",
+    "date": "2026-11-17",
+    "summary": "先查劳动合同（非竞业、IP、冲突），从小offer开始：付费电话或书面答复。",
+    "point": "按实际时间定价而非工资；美国自雇税15.3%；从相邻领域开始避开雇主客户。",
+    "link": "https://paydm.app/blog/consulting-side-hustle"
+  },
+  {
+    "cat": "side",
+    "tag": "副业/第二曲线",
+    "title": "How To Start A Consulting Business While Working Full Time (LinkedIn)",
+    "date": "2026-12-11",
+    "summary": "在职建立证据、验证需求、积累储蓄再决定离职。",
+    "point": "不必主动告诉雇主，但必须遵守合同；目标3-6个月生活费储蓄。",
+    "link": "https://www.linkedin.com/pulse/how-start-consulting-business-while-working-full-time-nate-woodbury-fgq1c"
+  },
+  {
+    "cat": "side",
+    "tag": "副业/第二曲线",
+    "title": "How to Start Consulting While Still Employed",
+    "date": "2026-08-02",
+    "summary": "不要先辞职再验证；用现有工作杠杆测试付费需求。",
+    "point": "检查合同条款后，用自己时间/设备服务非竞争客户。",
+    "link": "https://uwrecruiting.com/how-to-start-consulting-while-employed"
+  },
+  {
+    "cat": "side",
+    "tag": "副业/第二曲线",
+    "title": "Your Step-by-Step Guide to Starting a Consulting Side Hustle (Entrepreneur)",
+    "date": "2026-05-11",
+    "summary": "企业喜欢敏捷的fractional咨询；用问卷和价值定价保持灵活。",
+    "point": "建议有5年领域经验再独立；按周/月而非小时定价。",
+    "link": "https://www.entrepreneur.com/starting-a-business/your-step-by-step-guide-to-starting-a-consulting-side-hustle/503779"
+  },
+  {
+    "cat": "side",
+    "tag": "副业/第二曲线",
+    "title": "I'm Embracing Soft Retirement While Still Working Full Time (Business Insider)",
+    "date": "2026-12-27",
+    "summary": "在职逐步建立写作、教练、演讲第二曲线，为退休后选择权做准备。",
+    "point": "软退休不是减少工时，而是有意识地构建身份与技能过渡。",
+    "link": "https://www.businessinsider.com/soft-retirement-full-time-job-career-transition-2026-12"
+  },
+  {
+    "cat": "side",
+    "tag": "副业/第二曲线",
+    "title": "Your First 90 Days as a Consultant: Career Changer's Roadmap 2026",
+    "date": "2026-03-20",
+    "summary": "先算财务跑道、注册LLC、定价值定价、验证小项目再决定全职。",
+    "point": "独立咨询可计费20-25小时/周；目标年收入需加30%覆盖税与福利。",
+    "link": "https://www.metaintro.com/blog/first-90-days-consulting-business-career-change-2026"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Israeli Card Data: Claude Overtakes ChatGPT in Spending (Q4 2026)",
+    "date": "2026-12-30",
+    "summary": "Isracard客户AI工具支出同比三倍；Claude平均交易额是ChatGPT的两倍。",
+    "point": "尽管ChatGPT流量仍高4倍，但付费深度Claude领先，显示企业/高价值用户迁移。",
+    "link": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-919830"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Researchers Say OpenAI and Anthropic Lowered Safety Standards",
+    "date": "2026-12-29",
+    "summary": "7位现任/前员工宣誓声明支持多州诉讼，指控为赶发布降低安全标准。",
+    "point": "涉及Claude Opus 4发布时内部担忧、武器相关政策被削弱等具体指控。",
+    "link": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "AI Firms Take User Data First, Explain Later (Anthropic Device Check)",
+    "date": "2026-12-30",
+    "summary": "Anthropic在Claude Desktop运行隐藏设备检查（Umber Finch），收集硬件信息后道歉并删除。",
+    "point": "测试触及不足10%个人账户；公司称防欺诈，但未事先告知引发争议。",
+    "link": "https://www.dailyaithread.com/en/archive/2026-12-30"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "OpenAI Burned $13.5B Last Quarter and Missed Targets (Motley Fool)",
+    "date": "2026-12-30",
+    "summary": "OpenAI现金消耗巨大且未达内部目标；Anthropic估值接近3万亿美元。",
+    "point": "OpenAI承诺至2030年支出6000亿美元；收入增长放缓引发IPO估值担忧。",
+    "link": "https://www.fool.com/investing/2026/12/30/openai-burned-13-billion-last-quarter-and-missed-its-targets-here-s-what-it-means-for-anthropic-in-2027/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "AI Daily Digest Dec 30: OpenAI GPT-6.2 Cyber & Anthropic Device Scan",
+    "date": "2026-12-29",
+    "summary": "OpenAI发布专注漏洞发现的GPT-6.2 Cyber；Anthropic移除隐藏设备扫描模块。",
+    "point": "GPT-6.2 Cyber在ExploitBench上领先，但token消耗更高。",
+    "link": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-30-2026-openai-goes-cyber-anthropic-pulls-a-hidden-device-scan-1jj0"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "OpenAI, Anthropic and Google Released Over 70 AI Models in 2026",
+    "date": "2026-12-30",
+    "summary": "三大公司今年发布超70个模型（含变体近150），平均每5天一个。",
+    "point": "Google最多（38），OpenAI 26，Anthropic 9；加速推出安全与专业模型。",
+    "link": "https://biz.chosun.com/en/en-it/2026/12/30/5QYOMBA5QJEQZGLGJDU5JM6WAI/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "AI Frontier Daily: Anthropic Device Check, Google TPU & OpenAI Chips",
+    "date": "2026-12-30",
+    "summary": "Anthropic为隐藏设备检查道歉；Oracle获Broadcom贷款购买OpenAI定制芯片。",
+    "point": "Google TPU产能或于2027年匹配Nvidia；OpenAI内部强调收入优先于用户增长。",
+    "link": "https://thekstate.com/frontier/ai-frontier-daily/ai-frontier-daily-2026-12-30"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销/GEO",
     "title": "How to optimize for AI Overviews: A complete 2026 playbook (HubSpot)",
     "date": "2026-12-29",
     "summary": "Google Gemini用query fan-out把一个搜索拆成多个子查询，从3-5个来源综合答案；答案前置、问题式标题和schema有助于被引用。",
