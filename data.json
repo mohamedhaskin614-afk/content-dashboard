@@ -2,6 +2,276 @@
   {
     "cat": "geo",
     "tag": "出海营销/GEO",
+    "title": "GEO Playbook 2026: How to Get Your Brand Cited by AI Search",
+    "date": "2026-12-30",
+    "summary": "答案前置在前50词，使用定义句式，追踪AI可见性，优先优化Google AI Overviews如果已有top10排名。",
+    "point": "实体一致性+提取友好内容是被引用关键；从top10起步优化AIO。",
+    "link": "https://heyemmett.com/blogs/geo-playbook-ai-search-visibility"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销/GEO",
+    "title": "How To Optimize Content For AI Search Engines In 2027 [Updated]",
+    "date": "2026-12-30",
+    "summary": "Google称无需特殊写作风格；仅37.9% AIO引用来自top10，原创数据与作者署名提升引用率。",
+    "point": "直接答案开头+清晰HTML内容；忽略llms.txt等噱头。",
+    "link": "https://addlly.ai/blog/how-to-optimize-content-for-ai-search-engines/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销/GEO",
+    "title": "GEO Checklist: 36 Steps to Get Cited by AI Search",
+    "date": "2026-12-22",
+    "summary": "先追踪30-50买家提示词，确保爬虫访问，内容可独立回答子问题，修复实体事实。",
+    "point": "Search Console generative AI控制必须包含；query fan-out需同页覆盖子问题。",
+    "link": "https://llmpulse.ai/blog/geo-checklist/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销/GEO",
+    "title": "How to optimize for AI overviews (AIOs): A complete 2026 playbook",
+    "date": "2026-12-23",
+    "summary": "每节以1-2句直接答案开头，使用问题式标题+FAQ/Article schema，追踪专用AEO工具。",
+    "point": "FAQ schema答案40-60词最优；JSON-LD优先。",
+    "link": "https://blog.hubspot.com/marketing/optimize-for-ai-overviews"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销/GEO",
+    "title": "AI Search Optimization Checklist: 13 Steps in 4 Phases - Wellows",
+    "date": "2026-12-28",
+    "summary": "从提示词起步而非关键词；chunk级优化，建立原创数据与第三方引用权威。",
+    "point": "服务器端渲染关键内容；移除nosnippet以允许AIO使用。",
+    "link": "https://wellows.com/blog/ai-content-optimization-checklist/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销/GEO",
+    "title": "GEO & AIO Tactics (2026): Get Named in AI Overviews & ChatGPT",
+    "date": "2026-12-25",
+    "summary": "AI命名已有排名且描述一致的企业；plain text事实+100-300 token可引用段落。",
+    "point": "奖项是“最佳X”答案的强杠杆；Yelp等本地信号对AIO重要。",
+    "link": "https://helium-seo.com/blog/geo-aio-tactics/"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "How to Make Money on X: Original Content Rewards Explained",
+    "date": "2026-12-09",
+    "summary": "Original Content Rewards取代Revenue Sharing；需Premium+500验证粉+90天50万验证用户Home Timeline印象。",
+    "point": "合格印象来自Premium用户Home Timeline且可见≥50%；避免engagement bait。",
+    "link": "https://xgrowth.info/blog/how-to-make-money-on-x"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "X Monetization 2026: Requirements, Countries, Payouts",
+    "date": "2026-12-09",
+    "summary": "新计划要求原创内容，两周结算，最低$30；118国可用。",
+    "point": "评论印象不计入；再申请需等42天。",
+    "link": "https://contentmonetizing.com/en/x-monetization/"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "X (Twitter) monetization requirements: old rules and new",
+    "date": "2026-12-21",
+    "summary": "旧5百万印象变50万；必须原创，申请制而非自动加入。",
+    "point": "在自己时间线发帖才计入；Creator Studio看真实进度。",
+    "link": "https://inqik.com/apps/x-monetization-requirements/"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "Official: Original Content Rewards - X Help",
+    "date": "2026-12-01",
+    "summary": "官方政策：合格印象定义、资格要求、结算周期。",
+    "point": "必须主动发布原创内容；政治/政府账号不可加入。",
+    "link": "https://help.x.com/en/using-x/original-content-rewards"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "小红书 AI 笔记如何涨粉：别只展示作品，先想清楚读者能得到什么",
+    "date": "2026-12-29",
+    "summary": "从炫技转向利他；提供提示词/教程提升收藏与关注；案例4条笔记涨4000粉。",
+    "point": "吸引点击→留住读者（工具化）→促成关注（评论钩子）三阶段。",
+    "link": "https://entokyo.com/xiaohongshu-ai-content-growth-yooee/"
+  },
+  {
+    "cat": "media",
+    "tag": "自媒体变现",
+    "title": "小红书怎么变现？先分清 5 条路，0 粉和 1000 粉走法不一样",
+    "date": "2026-10-07",
+    "summary": "蒲公英、带货、知识付费等路径分层；0粉可靠搜索带货或知识服务。",
+    "point": "涨粉≠变现；精准画像比粉丝数更重要。",
+    "link": "https://www.hailuoshe.com/blog/xiaohongshu-how-to-monetize"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "The Cognitive Cost of Rumination (and How to Stop)",
+    "date": "2026-12-06",
+    "summary": "五步法：注意→决定中断→接受恐惧→重定向当下→承诺离开循环。",
+    "point": "反刍是习惯可打破；接受未知是关键。",
+    "link": "https://www.psychologytoday.com/us/blog/anxious-but-able/202612/the-cognitive-cost-of-rumination-and-how-to-stop"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "8 Types of Rumination: How to Stop, Cope, and Move On",
+    "date": "2026-11-30",
+    "summary": "识别8种形式（求解、预备、过度警觉等）；用当下行动打断循环。",
+    "point": "反刍是可学可废的习惯；先识别类型。",
+    "link": "https://www.psychologytoday.com/ca/blog/anxious-but-able/202611/8-types-of-rumination-how-to-stop-cope-and-move-on-0"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "Mental rumination: symptoms, causes and solutions",
+    "date": "2026-12-27",
+    "summary": "五种技巧：推迟、距离、具体化、回到当下、投入愉悦活动。",
+    "point": "推迟到固定时段是有效起点；defusion观察想法。",
+    "link": "https://www.c2.care/en/mental-rumination/"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "How to Stop Overthinking: A Psychologist's Practical Guide",
+    "date": "2026-12-23",
+    "summary": "命名循环、区分有无下一步、选择小行动或放下。",
+    "point": "有用思考有下一步；反刍无解则回到活动。",
+    "link": "https://www.barrywinbolt.com/how-to-stop-overthinking-a-psychologists-practical-guide/"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "Do You Ruminate? | Psychology Today",
+    "date": "2026-10-07",
+    "summary": "标签想法为反刍，评估成本收益，把why转how。",
+    "point": "生产性反刍导向行动；无生产力则停止。",
+    "link": "https://www.psychologytoday.com/nz/blog/anxiety-files/202610/do-you-ruminate"
+  },
+  {
+    "cat": "mental",
+    "tag": "心理健康",
+    "title": "6 Ways to Stop Overthinking and Regain Control",
+    "date": "2025-02-15",
+    "summary": "生理重置、延迟解决问题、三分钟自我同情。",
+    "point": "延迟解决创造空间；自我同情是有效解药。",
+    "link": "https://www.psychologytoday.com/us/blog/in-practice/202502/how-to-get-to-a-better-mental-state-when-youre-overthinking"
+  },
+  {
+    "cat": "side",
+    "tag": "副业/第二曲线",
+    "title": "Consulting Side Hustle: How to Start Without Quitting (2026)",
+    "date": "2026-11-17",
+    "summary": "先查合同；卖窄offer给信任圈；避免竞品与保密信息。",
+    "point": "美国自雇税15.3%；非竞业需按州法评估。",
+    "link": "https://paydm.app/blog/consulting-side-hustle"
+  },
+  {
+    "cat": "side",
+    "tag": "副业/第二曲线",
+    "title": "How To Start A Consulting Business While Working Full Time",
+    "date": "2026-12-11",
+    "summary": "在职建立客户与收入再离职；优先与客户工作而非完善业务。",
+    "point": "先积累3-6个月储蓄；检查冲突条款。",
+    "link": "https://www.linkedin.com/pulse/how-start-consulting-business-while-working-full-time-nate-woodbury-fgq1c"
+  },
+  {
+    "cat": "side",
+    "tag": "副业/第二曲线",
+    "title": "How to Start Consulting While Still Employed",
+    "date": "2026-08-02",
+    "summary": "用现有工作验证需求；勿先辞职；设定明确退出标准。",
+    "point": "重复需求+可交付证明才考虑离职。",
+    "link": "https://uwrecruiting.com/how-to-start-consulting-while-employed"
+  },
+  {
+    "cat": "side",
+    "tag": "副业/第二曲线",
+    "title": "Your First 90 Days as a Consultant: A Career Changer's Roadmap for 2026",
+    "date": "2026-03-20",
+    "summary": "评估跑道、设法律结构、价值定价；在职测试1-2项目。",
+    "point": "目标年收入+30%税后再除以可计费小时。",
+    "link": "https://www.metaintro.com/blog/first-90-days-consulting-business-career-change-2026"
+  },
+  {
+    "cat": "side",
+    "tag": "副业/第二曲线",
+    "title": "I'm Embracing Soft Retirement Without Working Fewer Hours",
+    "date": "2026-12-27",
+    "summary": "在职逐步建设写作、教练、演讲第二曲线，为退休积累选择权。",
+    "point": "软退休：不减时但建立并行兴趣与收入。",
+    "link": "https://www.businessinsider.com/soft-retirement-full-time-job-career-transition-2026-12"
+  },
+  {
+    "cat": "side",
+    "tag": "副业/第二曲线",
+    "title": "Your Step-by-Step Guide to Starting a Consulting Side Hustle",
+    "date": "2026-05-11",
+    "summary": "夏季启动在职咨询；价值定价或周/月费率；用问卷提升效率。",
+    "point": "5年经验后再独立；非按小时收费以保持灵活。",
+    "link": "https://www.entrepreneur.com/starting-a-business/your-step-by-step-guide-to-starting-a-consulting-side-hustle/503779"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Anthropic confirms foiled cyberattacks and puts security first in 2027",
+    "date": "2026-12-31",
+    "summary": "Amodei确认未被攻破，将安全列为2027首要，即使放缓模型开发。",
+    "point": "支持将研究算力与安全标准挂钩的立法。",
+    "link": "https://i10x.ai/news/anthropic-security-cyberattacks-amodei-2027"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Former OpenAI and Anthropic researchers detail effort to lower safety standards",
+    "date": "2026-12-31",
+    "summary": "前员工证词：内部安全标准“用发夹和胶带拼凑”；诉讼要求暂停高级模型。",
+    "point": "GPT-5.6 Sol被内部称为“最不对齐模型”。",
+    "link": "https://www.japantimes.co.jp/business/2026/12/30/tech/openai-anthropic-researchers-safety/"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Anthropic was a target too, its CEO confirms",
+    "date": "2026-12-31",
+    "summary": "Amodei称避免攻击有运气成分，行业需Race to the Top on security。",
+    "point": "无领先AI公司能阻止顶级攻击者窃取模型权重。",
+    "link": "https://casrai.org/news/anthropic-attacks-amodei-research-compute-security-law-2026"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "Anthropic puts security first, even if model development slows",
+    "date": "2026-12-31",
+    "summary": "顶级人才转向安全；支持算力与安全里程碑挂钩立法。",
+    "point": "安全路线图目标2027年7月1日60%+保护到位。",
+    "link": "https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "AI Frontier: Gemini Breach, Anthropic Security & Nvidia",
+    "date": "2026-12-31",
+    "summary": "Google Gemini代码被盗；Anthropic阻击类似尝试；Nvidia扩产计划。",
+    "point": "OpenAI硬件负责人称AI加速芯片与数据中心设计。",
+    "link": "https://thekstate.com/frontier/ai-frontier-daily/ai-frontier-daily-2026-12-31"
+  },
+  {
+    "cat": "ai",
+    "tag": "AI动态",
+    "title": "OpenAI Burned $13.5 Billion Last Quarter and Missed Its Targets",
+    "date": "2026-12-30",
+    "summary": "OpenAI上季烧13.5亿现金并未达标；Anthropic估值接近3万亿。",
+    "point": "Anthropic有2320亿现金储备，但承诺到2030达4520亿。",
+    "link": "https://www.fool.com/investing/2026/12/30/openai-burned-13-billion-last-quarter-and-missed-its-targets-here-s-what-it-means-for-anthropic-in-2027/"
+  },
+  {
+    "cat": "geo",
+    "tag": "出海营销/GEO",
     "title": "2026 SEO and GEO Best Practices: One Checklist for Google and AI Search (Wellows)",
     "date": "2026-12-29",
     "summary": "ChatGPT在95.9%回答中会搜索网页，前两行直接回答问题+第三方提及是被引用关键。",
